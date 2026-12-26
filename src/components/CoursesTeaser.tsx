@@ -45,7 +45,7 @@ export default function CoursesTeaser() {
           <div className="max-w-2xl">
             <span
               className="text-xs font-semibold uppercase tracking-widest"
-              style={{ color: "#C1604A" }}
+              style={{ color: "#A84A35" }}
             >
               Explore Your Subjects
             </span>
@@ -65,7 +65,7 @@ export default function CoursesTeaser() {
           <Link
             href="/students"
             className="inline-flex items-center gap-1.5 text-sm font-semibold whitespace-nowrap hover:gap-2 transition-all"
-            style={{ color: "#C1604A" }}
+            style={{ color: "#A84A35" }}
           >
             Open Student Hub <ArrowRight className="w-4 h-4" />
           </Link>
@@ -89,7 +89,7 @@ export default function CoursesTeaser() {
                     <span className="text-3xl">{card.icon}</span>
                     <span
                       className="text-[11px] font-semibold px-3 py-1 rounded-full"
-                      style={{ background: "#FAEAE4", color: "#C1604A" }}
+                      style={{ background: "#FAEAE4", color: "#A84A35" }}
                     >
                       {card.count} / {card.total} Topics Live
                     </span>
@@ -97,14 +97,14 @@ export default function CoursesTeaser() {
 
                   <div>
                     <h3
-                      className="font-bold text-xl leading-snug transition-colors group-hover:text-[#C1604A]"
+                      className="font-bold text-xl leading-snug transition-colors group-hover:text-[#A84A35]"
                       style={{ color: "#2C1810" }}
                     >
                       {card.full}
                     </h3>
                     <p
                       className="text-sm font-semibold mt-1"
-                      style={{ color: "#C1604A" }}
+                      style={{ color: "#A84A35" }}
                     >
                       {card.tagline}
                     </p>
@@ -125,12 +125,12 @@ export default function CoursesTeaser() {
                     className="flex items-center gap-1.5 text-xs font-medium"
                     style={{ color: "#7A5C52" }}
                   >
-                    <CheckCircle2 className="w-3.5 h-3.5" style={{ color: "#C1604A" }} />
+                    <CheckCircle2 className="w-3.5 h-3.5" style={{ color: "#A84A35" }} />
                     {card.badge} · Free Access
                   </span>
                   <span
                     className="flex items-center gap-1 text-xs font-semibold group-hover:gap-2 transition-all"
-                    style={{ color: "#C1604A" }}
+                    style={{ color: "#A84A35" }}
                   >
                     Browse All Topics
                     <ArrowRight className="w-3.5 h-3.5" />

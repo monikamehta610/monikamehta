@@ -15,11 +15,11 @@ export default function AboutPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         {/* Intro Header */}
         <section className="py-16 sm:py-20" style={{ background: "#FDF8F3" }}>
           <div className="max-w-6xl mx-auto px-6 lg:px-8">
-            <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+            <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
               About Monika
             </span>
             <h1

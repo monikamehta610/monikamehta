@@ -34,7 +34,7 @@ export default function Hero() {
               style={{
                 background: "#FAEAE4",
                 borderColor: "#E8D5C8",
-                color: "#C1604A",
+                color: "#A84A35",
               }}
             >
               <GraduationCap className="w-3.5 h-3.5" />
@@ -57,7 +57,7 @@ export default function Hero() {
 
             <p
               className="mt-5 text-lg font-semibold"
-              style={{ color: "#C1604A" }}
+              style={{ color: "#A84A35" }}
             >
               Understand. Investigate. Connect.
             </p>
@@ -100,7 +100,7 @@ export default function Hero() {
                 <span className="text-base font-bold">I&apos;m a teacher</span>
                 <span
                   className="mt-1.5 inline-flex items-center gap-1.5 text-xs font-medium group-hover:gap-2 transition-all"
-                  style={{ color: "#C1604A" }}
+                  style={{ color: "#A84A35" }}
                 >
                   Explore teaching resources
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -121,11 +121,11 @@ export default function Hero() {
                   className="w-9 h-9 rounded-lg flex items-center justify-center"
                   style={{ background: "#FFFFFF" }}
                 >
-                  <Compass className="w-4 h-4" style={{ color: "#C1604A" }} />
+                  <Compass className="w-4 h-4" style={{ color: "#A84A35" }} />
                 </div>
                 <span
                   className="text-[10px] font-bold uppercase tracking-widest"
-                  style={{ color: "#A8887E" }}
+                  style={{ color: "#8A6A5E" }}
                 >
                   IA &amp; EE
                 </span>
@@ -161,7 +161,7 @@ export default function Hero() {
                   </div>
                   <span
                     className="text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full"
-                    style={{ background: "#FAEAE4", color: "#C1604A" }}
+                    style={{ background: "#FAEAE4", color: "#A84A35" }}
                   >
                     Topic C1.2
                   </span>
@@ -178,7 +178,7 @@ export default function Hero() {
               </div>
               <span
                 className="inline-flex items-center gap-1 text-xs font-semibold"
-                style={{ color: "#C1604A" }}
+                style={{ color: "#A84A35" }}
               >
                 Open slides <ArrowRight className="w-3.5 h-3.5" />
               </span>
@@ -205,7 +205,7 @@ export default function Hero() {
                   </div>
                   <span
                     className="text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full"
-                    style={{ background: "#FAEAE4", color: "#C1604A" }}
+                    style={{ background: "#FAEAE4", color: "#A84A35" }}
                   >
                     Topic 6.2
                   </span>
@@ -222,7 +222,7 @@ export default function Hero() {
               </div>
               <span
                 className="inline-flex items-center gap-1 text-xs font-semibold"
-                style={{ color: "#C1604A" }}
+                style={{ color: "#A84A35" }}
               >
                 Open slides <ArrowRight className="w-3.5 h-3.5" />
               </span>
@@ -245,7 +245,7 @@ export default function Hero() {
                 className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
                 style={{ background: "#FAEAE4" }}
               >
-                <Icon className="w-5 h-5" style={{ color: "#C1604A" }} />
+                <Icon className="w-5 h-5" style={{ color: "#A84A35" }} />
               </div>
               <div>
                 <h2 className="text-base font-bold" style={{ color: "#2C1810" }}>

@@ -52,11 +52,11 @@ export default function ResearchStudioPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         {/* Hero */}
         <section className="py-16 sm:py-20" style={{ background: "#FDF8F3" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+            <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
               Research Studio
             </span>
             <h1
@@ -94,7 +94,7 @@ export default function ResearchStudioPage() {
         <section className="py-20 border-t" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-10">
             <div className="max-w-2xl">
-              <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+              <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                 Structure
               </span>
               <h2 className="mt-3 text-3xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
@@ -116,11 +116,11 @@ export default function ResearchStudioPage() {
                     <div className="flex items-start justify-between gap-2 mb-2">
                       <h3 className="text-base font-bold" style={{ color: "#2C1810" }}>{sub.title}</h3>
                       {sub.liveHref ? (
-                        <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold px-2.5 py-0.5 rounded-full shrink-0" style={{ background: "#FAEAE4", color: "#C1604A" }}>
+                        <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold px-2.5 py-0.5 rounded-full shrink-0" style={{ background: "#FAEAE4", color: "#A84A35" }}>
                           <CheckCircle2 className="w-3 h-3" /> Live
                         </span>
                       ) : (
-                        <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold px-2.5 py-0.5 rounded-full shrink-0" style={{ background: "#FFFFFF", color: "#A8887E", border: "1px solid #E8D5C8" }}>
+                        <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold px-2.5 py-0.5 rounded-full shrink-0" style={{ background: "#FFFFFF", color: "#8A6A5E", border: "1px solid #E8D5C8" }}>
                           <Clock className="w-3 h-3" /> Planned
                         </span>
                       )}
@@ -131,7 +131,7 @@ export default function ResearchStudioPage() {
                     <Link
                       href={sub.liveHref}
                       className="mt-4 inline-flex items-center gap-1 text-xs font-semibold"
-                      style={{ color: "#C1604A" }}
+                      style={{ color: "#A84A35" }}
                     >
                       {sub.liveLabel} <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
@@ -146,7 +146,7 @@ export default function ResearchStudioPage() {
         <section className="py-20 border-t" style={{ background: "#F5EDE3", borderColor: "#E8D5C8" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-10">
             <div className="max-w-2xl">
-              <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+              <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                 In Development
               </span>
               <h2 className="mt-3 text-3xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
@@ -167,7 +167,7 @@ export default function ResearchStudioPage() {
                   <div>
                     <div className="flex items-center justify-between mb-4">
                       <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: "#FAEAE4" }}>
-                        <Icon className="w-5 h-5" style={{ color: "#C1604A" }} />
+                        <Icon className="w-5 h-5" style={{ color: "#A84A35" }} />
                       </div>
                       <span
                         className="text-[11px] font-semibold px-3 py-1 rounded-full"
@@ -188,7 +188,7 @@ export default function ResearchStudioPage() {
               className="rounded-2xl border p-6 flex items-start gap-4"
               style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}
             >
-              <ShieldCheck className="w-5 h-5 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+              <ShieldCheck className="w-5 h-5 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
               <div className="text-sm leading-relaxed" style={{ color: "#7A5C52" }}>
                 <strong style={{ color: "#2C1810" }}>Academic integrity commitment:</strong> All Research Studio templates and guides are designed to support independent student investigation — never to supply completed assessed work. Always verify alignment with the current official IB assessment guide for your cohort.
               </div>

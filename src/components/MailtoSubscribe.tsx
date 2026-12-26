@@ -39,7 +39,7 @@ export function MailtoNewsletter({
       <div className="max-w-2xl space-y-3">
         <span
           className="text-xs font-semibold uppercase tracking-widest"
-          style={{ color: "#C1604A" }}
+          style={{ color: "#A84A35" }}
         >
           Newsletter
         </span>
@@ -59,14 +59,14 @@ export function MailtoNewsletter({
           className="mt-6 flex items-start gap-3 rounded-2xl border p-4"
           style={{ background: "#FAEAE4", borderColor: "#E8D5C8" }}
         >
-          <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+          <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
           <div className="text-sm" style={{ color: "#2C1810" }}>
             Your email client should open with a pre-filled subscription message. Send it to join the newsletter!
             <button
               type="button"
               onClick={() => setSent(false)}
               className="block mt-2 text-xs font-semibold underline cursor-pointer"
-              style={{ color: "#C1604A" }}
+              style={{ color: "#A84A35" }}
             >
               Compose again
             </button>
@@ -112,7 +112,7 @@ export function MailtoNewsletter({
           </button>
         </form>
       )}
-      <p className="mt-3 text-xs" style={{ color: "#A8887E" }}>
+      <p className="mt-3 text-xs" style={{ color: "#8A6A5E" }}>
         Opens a pre-filled email in your mail app — no account or third-party tracker required.
       </p>
     </div>
@@ -152,19 +152,19 @@ export function ResourceFeedback({ pageLabel }: { pageLabel: string }) {
         <button
           type="button"
           onClick={() => openFeedback(true)}
-          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border text-xs font-semibold transition-colors hover:border-[#C1604A] hover:text-[#C1604A] cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border text-xs font-semibold transition-colors hover:border-[#C1604A] hover:text-[#A84A35] cursor-pointer"
           style={{ borderColor: "#E8D5C8", background: "#FDF8F3", color: "#2C1810" }}
         >
-          <ThumbsUp className="w-3.5 h-3.5" style={{ color: "#C1604A" }} />
+          <ThumbsUp className="w-3.5 h-3.5" style={{ color: "#A84A35" }} />
           Yes, helpful
         </button>
         <button
           type="button"
           onClick={() => openFeedback(false)}
-          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border text-xs font-semibold transition-colors hover:border-[#C1604A] hover:text-[#C1604A] cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border text-xs font-semibold transition-colors hover:border-[#C1604A] hover:text-[#A84A35] cursor-pointer"
           style={{ borderColor: "#E8D5C8", background: "#FDF8F3", color: "#2C1810" }}
         >
-          <MessageSquare className="w-3.5 h-3.5" style={{ color: "#C1604A" }} />
+          <MessageSquare className="w-3.5 h-3.5" style={{ color: "#A84A35" }} />
           Suggest next resource
         </button>
       </div>
@@ -193,10 +193,10 @@ export function MailtoButton({
       <button
         type="button"
         onClick={handleClick}
-        className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl border text-sm font-semibold transition-colors hover:border-[#C1604A] hover:text-[#C1604A] cursor-pointer"
+        className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl border text-sm font-semibold transition-colors hover:border-[#C1604A] hover:text-[#A84A35] cursor-pointer"
         style={{ borderColor: "#E8D5C8", background: "#FFFFFF", color: "#2C1810" }}
       >
-        <Mail className="w-4 h-4" style={{ color: "#C1604A" }} />
+        <Mail className="w-4 h-4" style={{ color: "#A84A35" }} />
         {label}
       </button>
     );

@@ -56,11 +56,11 @@ export default function ScienceJournalPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         {/* Hero */}
         <section className="py-16 sm:py-20" style={{ background: "#FDF8F3" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
               <Newspaper className="w-3.5 h-3.5" /> The Science Journal
             </span>
             <h1
@@ -91,7 +91,7 @@ export default function ScienceJournalPage() {
           <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-10">
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
               <div className="max-w-2xl">
-                <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+                <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                   Upcoming Editions
                 </span>
                 <h2 className="mt-3 text-3xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
@@ -120,11 +120,11 @@ export default function ScienceJournalPage() {
                     <div className="flex items-center justify-between gap-2 mb-4">
                       <span
                         className="text-[10.5px] font-semibold px-2.5 py-1 rounded-full"
-                        style={{ background: "#FAEAE4", color: "#C1604A" }}
+                        style={{ background: "#FAEAE4", color: "#A84A35" }}
                       >
                         {article.category}
                       </span>
-                      <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold" style={{ color: "#A8887E" }}>
+                      <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold" style={{ color: "#8A6A5E" }}>
                         <Clock className="w-3 h-3" /> Coming Soon
                       </span>
                     </div>

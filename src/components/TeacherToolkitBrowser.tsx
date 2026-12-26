@@ -158,7 +158,7 @@ export default function TeacherToolkitBrowser() {
           <div className="max-w-2xl">
             <span
               className="text-xs font-semibold uppercase tracking-widest"
-              style={{ color: "#C1604A" }}
+              style={{ color: "#A84A35" }}
             >
               Educator Categories · Separated by Subject
             </span>
@@ -261,7 +261,7 @@ export default function TeacherToolkitBrowser() {
             >
               <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-[11px] font-semibold uppercase tracking-wide mr-1" style={{ color: "#A8887E" }}>
+                  <span className="text-[11px] font-semibold uppercase tracking-wide mr-1" style={{ color: "#8A6A5E" }}>
                     {subjectLabel} Level:
                   </span>
                   {(["all", "SL & HL", "HL Only"] as const).map((lvl) => (
@@ -296,7 +296,7 @@ export default function TeacherToolkitBrowser() {
                 <div className="relative w-full lg:w-72">
                   <Search
                     className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2"
-                    style={{ color: "#A8887E" }}
+                    style={{ color: "#8A6A5E" }}
                   />
                   <input
                     type="text"
@@ -338,7 +338,7 @@ export default function TeacherToolkitBrowser() {
                         <div className="flex flex-wrap items-center gap-2 mb-1">
                           <span
                             className="text-xs font-bold px-2.5 py-0.5 rounded-full"
-                            style={{ background: "#FAEAE4", color: "#C1604A" }}
+                            style={{ background: "#FAEAE4", color: "#A84A35" }}
                           >
                             {plan.code}
                           </span>
@@ -348,7 +348,7 @@ export default function TeacherToolkitBrowser() {
                           >
                             {plan.level}
                           </span>
-                          <span className="text-[11px] font-medium" style={{ color: "#A8887E" }}>
+                          <span className="text-[11px] font-medium" style={{ color: "#8A6A5E" }}>
                             {plan.hours}
                           </span>
                         </div>
@@ -360,9 +360,9 @@ export default function TeacherToolkitBrowser() {
                         </div>
                       </div>
                       {isOpen ? (
-                        <ChevronUp className="w-5 h-5 shrink-0" style={{ color: "#C1604A" }} />
+                        <ChevronUp className="w-5 h-5 shrink-0" style={{ color: "#A84A35" }} />
                       ) : (
-                        <ChevronDown className="w-5 h-5 shrink-0" style={{ color: "#A8887E" }} />
+                        <ChevronDown className="w-5 h-5 shrink-0" style={{ color: "#8A6A5E" }} />
                       )}
                     </button>
 
@@ -372,7 +372,7 @@ export default function TeacherToolkitBrowser() {
                         style={{ borderColor: "#E8D5C8", background: "#FDF8F3" }}
                       >
                         <div className="rounded-xl border p-4" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
-                          <h4 className="text-xs font-bold uppercase tracking-widest mb-2.5" style={{ color: "#C1604A" }}>
+                          <h4 className="text-xs font-bold uppercase tracking-widest mb-2.5" style={{ color: "#A84A35" }}>
                             Topic-wise Lesson Outline
                           </h4>
                           <ul className="space-y-1.5 text-sm" style={{ color: "#2C1810" }}>
@@ -386,13 +386,13 @@ export default function TeacherToolkitBrowser() {
                         </div>
 
                         <div className="rounded-xl border p-4" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
-                          <h4 className="text-xs font-bold uppercase tracking-widest mb-2.5 flex items-center gap-1.5" style={{ color: "#C1604A" }}>
+                          <h4 className="text-xs font-bold uppercase tracking-widest mb-2.5 flex items-center gap-1.5" style={{ color: "#A84A35" }}>
                             <Target className="w-3.5 h-3.5" /> Learning Objectives
                           </h4>
                           <ul className="space-y-1.5 text-sm" style={{ color: "#2C1810" }}>
                             {plan.objectives.map((item) => (
                               <li key={item} className="flex items-start gap-2">
-                                <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+                                <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
                                 <span>{item}</span>
                               </li>
                             ))}
@@ -400,7 +400,7 @@ export default function TeacherToolkitBrowser() {
                         </div>
 
                         <div className="rounded-xl border p-4" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
-                          <h4 className="text-xs font-bold uppercase tracking-widest mb-1.5 flex items-center gap-1.5" style={{ color: "#C1604A" }}>
+                          <h4 className="text-xs font-bold uppercase tracking-widest mb-1.5 flex items-center gap-1.5" style={{ color: "#A84A35" }}>
                             <Sparkles className="w-3.5 h-3.5" /> Classroom Starter Activity (5–10 min)
                           </h4>
                           <p className="text-sm leading-relaxed" style={{ color: "#7A5C52" }}>
@@ -409,7 +409,7 @@ export default function TeacherToolkitBrowser() {
                         </div>
 
                         <div className="rounded-xl border p-4" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
-                          <h4 className="text-xs font-bold uppercase tracking-widest mb-1.5 flex items-center gap-1.5" style={{ color: "#C1604A" }}>
+                          <h4 className="text-xs font-bold uppercase tracking-widest mb-1.5 flex items-center gap-1.5" style={{ color: "#A84A35" }}>
                             <FlaskConical className="w-3.5 h-3.5" /> Inquiry-Based Learning Idea
                           </h4>
                           <p className="text-sm leading-relaxed" style={{ color: "#7A5C52" }}>
@@ -419,7 +419,7 @@ export default function TeacherToolkitBrowser() {
 
                         <div className="lg:col-span-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-xl border p-4" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
                           <div className="text-sm" style={{ color: "#2C1810" }}>
-                            <strong style={{ color: "#C1604A" }}>Lesson Closure / Exit Check: </strong>
+                            <strong style={{ color: "#A84A35" }}>Lesson Closure / Exit Check: </strong>
                             <span style={{ color: "#7A5C52" }}>{plan.closure}</span>
                           </div>
                           <a
@@ -451,7 +451,7 @@ export default function TeacherToolkitBrowser() {
         {activeTab === "classroom-resources" && (
           <div className="rounded-3xl border p-8 sm:p-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
             <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full" style={{ background: "#FAEAE4", color: "#C1604A" }}>
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full" style={{ background: "#FAEAE4", color: "#A84A35" }}>
                 <CheckCircle2 className="w-3.5 h-3.5" /> {currentPlans.length} / {currentPlans.length} Live {subjectLabel} Decks
               </span>
               <h3 className="mt-4 text-2xl font-bold" style={{ color: "#2C1810" }}>
@@ -479,12 +479,12 @@ export default function TeacherToolkitBrowser() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
               <div className="rounded-3xl border p-7 space-y-3" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
                 <div className="flex items-center gap-2">
-                  <Wrench className="w-4 h-4" style={{ color: "#C1604A" }} />
+                  <Wrench className="w-4 h-4" style={{ color: "#A84A35" }} />
                   <h3 className="text-lg font-bold" style={{ color: "#2C1810" }}>
                     {subjectLabel}{" "}Tools &amp; Experimental Hours
                   </h3>
                 </div>
-                <p className="text-xs font-semibold uppercase tracking-wide pt-1" style={{ color: "#C1604A" }}>
+                <p className="text-xs font-semibold uppercase tracking-wide pt-1" style={{ color: "#A84A35" }}>
                   {subjectSkills.hoursLabel}
                 </p>
                 <p className="text-xs leading-relaxed" style={{ color: "#7A5C52" }}>
@@ -504,13 +504,13 @@ export default function TeacherToolkitBrowser() {
                 <ul className="space-y-2.5 text-xs leading-relaxed" style={{ color: "#7A5C52" }}>
                   {subjectSkills.inquiryStages.map((s) => (
                     <li key={s} className="flex items-start gap-2">
-                      <CheckCircle2 className="w-3.5 h-3.5 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+                      <CheckCircle2 className="w-3.5 h-3.5 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
                       <span>{s}</span>
                     </li>
                   ))}
                 </ul>
                 <div className="pt-3 border-t flex items-start gap-2 text-xs leading-relaxed" style={{ borderColor: "#E8D5C8", color: "#7A5C52" }}>
-                  <ShieldCheck className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+                  <ShieldCheck className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
                   <span>
                     <strong style={{ color: "#2C1810" }}>Safety &amp; ethics:</strong> {subjectSkills.safetyNote}
                   </span>
@@ -519,7 +519,7 @@ export default function TeacherToolkitBrowser() {
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-[11px] font-semibold uppercase tracking-wide mr-1" style={{ color: "#A8887E" }}>
+              <span className="text-[11px] font-semibold uppercase tracking-wide mr-1" style={{ color: "#8A6A5E" }}>
                 {subjectLabel} investigation type:
               </span>
               {availablePracTypes.map((t) => (
@@ -546,7 +546,7 @@ export default function TeacherToolkitBrowser() {
                     <div className="flex flex-wrap items-center gap-2 mb-3">
                       <span
                         className="text-[10.5px] font-bold px-2.5 py-0.5 rounded-full"
-                        style={{ background: "#FAEAE4", color: "#C1604A" }}
+                        style={{ background: "#FAEAE4", color: "#A84A35" }}
                       >
                         {subjectLabel} · {prac.type}
                       </span>
@@ -558,7 +558,7 @@ export default function TeacherToolkitBrowser() {
                       </span>
                     </div>
                     <h4 className="text-base font-bold" style={{ color: "#2C1810" }}>{prac.title}</h4>
-                    <p className="text-xs font-semibold mt-0.5" style={{ color: "#A8887E" }}>{prac.topics}</p>
+                    <p className="text-xs font-semibold mt-0.5" style={{ color: "#8A6A5E" }}>{prac.topics}</p>
                     <p className="text-sm mt-2.5 leading-relaxed" style={{ color: "#7A5C52" }}>{prac.summary}</p>
                   </div>
 
@@ -592,7 +592,7 @@ export default function TeacherToolkitBrowser() {
           <div className="space-y-8">
             <div className="rounded-3xl border p-7 sm:p-8 space-y-6" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
               <div>
-                <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+                <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                   Verified Official Structure
                 </span>
                 <h3 className="text-2xl font-bold mt-1" style={{ color: "#2C1810" }}>
@@ -614,7 +614,7 @@ export default function TeacherToolkitBrowser() {
                         <div key={r.paper} className="p-4 text-xs space-y-1">
                           <div className="flex items-center justify-between font-bold" style={{ color: "#2C1810" }}>
                             <span>{r.paper}</span>
-                            <span style={{ color: "#C1604A" }}>{r.weighting} · {r.duration} · {r.totalMarks}</span>
+                            <span style={{ color: "#A84A35" }}>{r.weighting} · {r.duration} · {r.totalMarks}</span>
                           </div>
                           <p style={{ color: "#7A5C52" }}>{r.structure}</p>
                         </div>
@@ -622,7 +622,7 @@ export default function TeacherToolkitBrowser() {
                       <div className="p-4 text-xs space-y-1" style={{ background: "#FFFFFF" }}>
                         <div className="flex items-center justify-between font-bold" style={{ color: "#2C1810" }}>
                           <span>IA: {activeSpec.iaTitle}</span>
-                          <span style={{ color: "#C1604A" }}>{iaWt} · {activeSpec.iaDuration} · {activeSpec.iaTotalMarks} marks</span>
+                          <span style={{ color: "#A84A35" }}>{iaWt} · {activeSpec.iaDuration} · {activeSpec.iaTotalMarks} marks</span>
                         </div>
                         <p style={{ color: "#7A5C52" }}>{activeSpec.iaWordLimit}. Internally assessed, externally moderated.</p>
                       </div>
@@ -642,11 +642,11 @@ export default function TeacherToolkitBrowser() {
                         <span className="text-sm font-bold" style={{ color: "#2C1810" }}>
                           {subject === "ess" ? `${c.code}: ${c.title}` : c.title}
                         </span>
-                        <span className="text-xs font-bold px-2.5 py-0.5 rounded-full shrink-0" style={{ background: "#FAEAE4", color: "#C1604A" }}>
+                        <span className="text-xs font-bold px-2.5 py-0.5 rounded-full shrink-0" style={{ background: "#FAEAE4", color: "#A84A35" }}>
                           {c.marks} marks
                         </span>
                       </div>
-                      <p className="text-xs mb-2.5 font-medium" style={{ color: "#C1604A" }}>{c.focus}</p>
+                      <p className="text-xs mb-2.5 font-medium" style={{ color: "#A84A35" }}>{c.focus}</p>
                       <ul className="space-y-1.5 text-xs leading-relaxed" style={{ color: "#7A5C52" }}>
                         {c.checkpoints.map((cp) => (
                           <li key={cp}>• {cp}</li>
@@ -670,7 +670,7 @@ export default function TeacherToolkitBrowser() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {FORMATIVE_ACTIVITIES.map((act) => (
                   <div key={act.title} className="rounded-2xl border p-5" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
-                    <span className="text-[10.5px] font-semibold uppercase tracking-wide" style={{ color: "#C1604A" }}>
+                    <span className="text-[10.5px] font-semibold uppercase tracking-wide" style={{ color: "#A84A35" }}>
                       {act.timing}
                     </span>
                     <h4 className="text-sm font-bold mt-1" style={{ color: "#2C1810" }}>{act.title}</h4>
@@ -690,14 +690,14 @@ export default function TeacherToolkitBrowser() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {subjectDiagnostics.map((m) => (
                   <div key={m.topic} className="rounded-2xl border p-5 space-y-2" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
-                    <span className="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full" style={{ background: "#FAEAE4", color: "#C1604A" }}>
+                    <span className="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full" style={{ background: "#FAEAE4", color: "#A84A35" }}>
                       {m.topic}
                     </span>
                     <p className="text-xs font-semibold" style={{ color: "#2C1810" }}>
                       Common trap: <span className="font-normal" style={{ color: "#7A5C52" }}>{m.misconception}</span>
                     </p>
                     <p className="text-xs" style={{ color: "#2C1810" }}>
-                      <strong style={{ color: "#C1604A" }}>Guide-aligned fix:</strong> <span style={{ color: "#7A5C52" }}>{m.fix}</span>
+                      <strong style={{ color: "#A84A35" }}>Guide-aligned fix:</strong> <span style={{ color: "#7A5C52" }}>{m.fix}</span>
                     </p>
                   </div>
                 ))}
@@ -712,7 +712,7 @@ export default function TeacherToolkitBrowser() {
                 </h3>
                 {subjectCommandTerms.map((grp) => (
                   <div key={grp.ao} className="space-y-2">
-                    <h4 className="text-xs font-bold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+                    <h4 className="text-xs font-bold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                       {grp.ao}
                     </h4>
                     <div className="space-y-1.5">
@@ -768,11 +768,11 @@ export default function TeacherToolkitBrowser() {
                       <div className="flex flex-wrap items-center gap-2 mb-2">
                         <span
                           className="text-[11px] font-semibold px-3 py-1 rounded-full"
-                          style={{ background: "#FAEAE4", color: "#C1604A" }}
+                          style={{ background: "#FAEAE4", color: "#A84A35" }}
                         >
                           {ref.category}
                         </span>
-                        <span className="text-xs font-medium" style={{ color: "#A8887E" }}>
+                        <span className="text-xs font-medium" style={{ color: "#8A6A5E" }}>
                           {ref.readTime}
                         </span>
                       </div>
@@ -784,9 +784,9 @@ export default function TeacherToolkitBrowser() {
                       </p>
                     </div>
                     {isOpen ? (
-                      <ChevronUp className="w-5 h-5 shrink-0 mt-1" style={{ color: "#C1604A" }} />
+                      <ChevronUp className="w-5 h-5 shrink-0 mt-1" style={{ color: "#A84A35" }} />
                     ) : (
-                      <ChevronDown className="w-5 h-5 shrink-0 mt-1" style={{ color: "#A8887E" }} />
+                      <ChevronDown className="w-5 h-5 shrink-0 mt-1" style={{ color: "#8A6A5E" }} />
                     )}
                   </button>
 
@@ -801,13 +801,13 @@ export default function TeacherToolkitBrowser() {
                         ))}
                       </div>
                       <div className="rounded-2xl border p-5" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
-                        <h4 className="text-xs font-bold uppercase tracking-widest mb-3" style={{ color: "#C1604A" }}>
+                        <h4 className="text-xs font-bold uppercase tracking-widest mb-3" style={{ color: "#A84A35" }}>
                           Classroom Takeaways
                         </h4>
                         <ul className="space-y-2 text-sm" style={{ color: "#7A5C52" }}>
                           {ref.classroomTakeaways.map((tip) => (
                             <li key={tip} className="flex items-start gap-2.5">
-                              <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+                              <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
                               <span>{tip}</span>
                             </li>
                           ))}

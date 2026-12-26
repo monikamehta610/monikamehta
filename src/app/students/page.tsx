@@ -52,13 +52,13 @@ export default function StudentsPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         {/* Page Header */}
         <section className="py-16 sm:py-20" style={{ background: "#FDF8F3" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <span
               className="text-xs font-semibold uppercase tracking-widest"
-              style={{ color: "#C1604A" }}
+              style={{ color: "#A84A35" }}
             >
               For Students
             </span>
@@ -105,7 +105,7 @@ export default function StudentsPage() {
           <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-10">
             <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
               <div className="max-w-2xl">
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full" style={{ background: "#FAEAE4", color: "#C1604A" }}>
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full" style={{ background: "#FAEAE4", color: "#A84A35" }}>
                   <CheckCircle2 className="w-3.5 h-3.5" /> {bioCount} Interactive Slide Decks Live
                 </span>
                 <h2 className="mt-4 text-3xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
@@ -118,7 +118,7 @@ export default function StudentsPage() {
               <Link
                 href="/courses/biology"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold hover:gap-2 transition-all whitespace-nowrap"
-                style={{ color: "#C1604A" }}
+                style={{ color: "#A84A35" }}
               >
                 Open Biology Deck Library <ArrowRight className="w-4 h-4" />
               </Link>
@@ -128,7 +128,7 @@ export default function StudentsPage() {
             <div className="rounded-3xl border p-8" style={{ background: "#FDF8F3", borderColor: "#E8D5C8" }}>
               <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
                 <div>
-                  <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+                  <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                     Signature Feature · Short Guides Coming Soon
                   </span>
                   <h3 className="text-xl font-bold mt-1" style={{ color: "#2C1810" }}>
@@ -148,14 +148,14 @@ export default function StudentsPage() {
                     style={{ background: "#FFFFFF", borderColor: "#E8D5C8", textDecoration: "none" }}
                   >
                     <div>
-                      <div className="text-xs font-semibold" style={{ color: "#C1604A" }}>
+                      <div className="text-xs font-semibold" style={{ color: "#A84A35" }}>
                         {item.topic} · Live Slides
                       </div>
                       <div className="text-sm font-semibold mt-0.5" style={{ color: "#2C1810" }}>
                         {item.title}
                       </div>
                     </div>
-                    <ArrowRight className="w-4 h-4 shrink-0 transition-transform group-hover:translate-x-0.5" style={{ color: "#A8887E" }} />
+                    <ArrowRight className="w-4 h-4 shrink-0 transition-transform group-hover:translate-x-0.5" style={{ color: "#8A6A5E" }} />
                   </a>
                 ))}
               </div>
@@ -168,7 +168,7 @@ export default function StudentsPage() {
           <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-10">
             <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
               <div className="max-w-2xl">
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full" style={{ background: "#FAEAE4", color: "#C1604A" }}>
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full" style={{ background: "#FAEAE4", color: "#A84A35" }}>
                   <CheckCircle2 className="w-3.5 h-3.5" /> {essCount} Interactive Slide Decks Live
                 </span>
                 <h2 className="mt-4 text-3xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
@@ -181,7 +181,7 @@ export default function StudentsPage() {
               <Link
                 href="/courses/ess"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold hover:gap-2 transition-all whitespace-nowrap"
-                style={{ color: "#C1604A" }}
+                style={{ color: "#A84A35" }}
               >
                 Open ESS Deck Library <ArrowRight className="w-4 h-4" />
               </Link>
@@ -203,7 +203,7 @@ export default function StudentsPage() {
                   <div>
                     <div className="flex items-center justify-between mb-2">
                       <h3 className="text-base font-bold" style={{ color: "#2C1810" }}>{item.label}</h3>
-                      <Layers className="w-4 h-4" style={{ color: "#C1604A" }} />
+                      <Layers className="w-4 h-4" style={{ color: "#A84A35" }} />
                     </div>
                     <p className="text-xs leading-relaxed" style={{ color: "#7A5C52" }}>{item.desc}</p>
                   </div>
@@ -218,7 +218,7 @@ export default function StudentsPage() {
             <div className="rounded-3xl border p-8" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
               <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
                 <div>
-                  <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+                  <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                     Signature Feature · Coming Soon
                   </span>
                   <h3 className="text-xl font-bold mt-1" style={{ color: "#2C1810" }}>
@@ -249,7 +249,7 @@ export default function StudentsPage() {
         <section className="py-20 border-t" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-10">
             <div className="max-w-2xl">
-              <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+              <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                 Assessment Preparation
               </span>
               <h2 className="mt-3 text-3xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
@@ -269,14 +269,14 @@ export default function StudentsPage() {
                     style={{ background: "#FDF8F3", borderColor: "#E8D5C8" }}
                   >
                     <div className="flex items-center gap-2.5">
-                      <BookOpen className="w-4 h-4 shrink-0" style={{ color: "#C1604A" }} />
+                      <BookOpen className="w-4 h-4 shrink-0" style={{ color: "#A84A35" }} />
                       <span className="text-sm font-semibold" style={{ color: "#2C1810" }}>
                         {tool.title}
                       </span>
                     </div>
                     <span
                       className="text-[10.5px] font-semibold px-2.5 py-0.5 rounded-full"
-                      style={{ background: "#FFFFFF", color: "#A8887E", border: "1px solid #E8D5C8" }}
+                      style={{ background: "#FFFFFF", color: "#8A6A5E", border: "1px solid #E8D5C8" }}
                     >
                       {tool.status}
                     </span>
@@ -289,7 +289,7 @@ export default function StudentsPage() {
                 style={{ background: "#FDF8F3", borderColor: "#E8D5C8" }}
               >
                 <div>
-                  <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+                  <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                     Coming Soon
                   </span>
                   <h3 className="text-xl font-bold mt-1" style={{ color: "#2C1810" }}>
@@ -313,7 +313,7 @@ export default function StudentsPage() {
                 <Link
                   href="/courses/ess"
                   className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold"
-                  style={{ color: "#C1604A" }}
+                  style={{ color: "#A84A35" }}
                 >
                   Practice inside ESS Course Portal <ArrowRight className="w-4 h-4" />
                 </Link>

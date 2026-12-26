@@ -17,7 +17,7 @@ export default function IaEeGuide() {
         <div className="max-w-3xl">
           <span
             className="text-xs font-semibold uppercase tracking-widest"
-            style={{ color: "#C1604A" }}
+            style={{ color: "#A84A35" }}
           >
             Official Latest Criteria &amp; Marks
           </span>
@@ -47,11 +47,11 @@ export default function IaEeGuide() {
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                   <span
                     className="text-xs font-semibold px-3 py-1 rounded-full"
-                    style={{ background: "#FAEAE4", color: "#C1604A" }}
+                    style={{ background: "#FAEAE4", color: "#A84A35" }}
                   >
                     {spec.slug === "biology" ? "🧬" : "🌍"} {spec.firstAssessment}
                   </span>
-                  <span className="text-xs font-semibold" style={{ color: "#A8887E" }}>
+                  <span className="text-xs font-semibold" style={{ color: "#8A6A5E" }}>
                     {spec.iaDuration} · {spec.iaWordLimit}
                   </span>
                 </div>
@@ -66,7 +66,7 @@ export default function IaEeGuide() {
                     className="rounded-2xl p-3.5 text-center border"
                     style={{ background: "#FDF8F3", borderColor: "#E8D5C8" }}
                   >
-                    <div className="text-xl font-bold" style={{ color: "#C1604A" }}>
+                    <div className="text-xl font-bold" style={{ color: "#A84A35" }}>
                       {spec.iaTotalMarks}
                     </div>
                     <div className="text-[11px] font-medium" style={{ color: "#7A5C52" }}>
@@ -110,12 +110,12 @@ export default function IaEeGuide() {
                           className="text-sm font-bold flex items-center gap-2"
                           style={{ color: "#2C1810" }}
                         >
-                          <CheckCircle2 className="w-3.5 h-3.5 shrink-0" style={{ color: "#C1604A" }} />
+                          <CheckCircle2 className="w-3.5 h-3.5 shrink-0" style={{ color: "#A84A35" }} />
                           {spec.slug === "ess" ? `${c.code}: ${c.title}` : c.title}
                         </h4>
                         <span
                           className="text-xs font-bold px-2.5 py-0.5 rounded-full shrink-0"
-                          style={{ background: "#FAEAE4", color: "#C1604A" }}
+                          style={{ background: "#FAEAE4", color: "#A84A35" }}
                         >
                           {c.marks} marks
                         </span>
@@ -133,25 +133,25 @@ export default function IaEeGuide() {
                   style={{ borderColor: "#E8D5C8", color: "#7A5C52" }}
                 >
                   <div className="flex items-center gap-1.5 font-semibold" style={{ color: "#2C1810" }}>
-                    <FileText className="w-3.5 h-3.5" style={{ color: "#C1604A" }} />
+                    <FileText className="w-3.5 h-3.5" style={{ color: "#A84A35" }} />
                     Required start-of-report details:
                   </div>
                   <p>{spec.headerDetails.join(" · ")}</p>
                   <div className="flex items-start gap-1.5 pt-1">
-                    <Users className="w-3.5 h-3.5 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+                    <Users className="w-3.5 h-3.5 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
                     <span>{spec.collaborativeRule}</span>
                   </div>
                 </div>
               </div>
 
               <div className="mt-6 pt-5 border-t flex items-center justify-between" style={{ borderColor: "#E8D5C8" }}>
-                <span className="text-[11px]" style={{ color: "#A8887E" }}>
+                <span className="text-[11px]" style={{ color: "#8A6A5E" }}>
                   {spec.guideVersionNote}
                 </span>
                 <Link
                   href={`/courses/${spec.slug}#ia-guide`}
                   className="inline-flex items-center gap-1 text-xs font-semibold hover:gap-1.5 transition-all shrink-0"
-                  style={{ color: "#C1604A" }}
+                  style={{ color: "#A84A35" }}
                 >
                   Full {spec.shortName} IA guide <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
@@ -167,7 +167,7 @@ export default function IaEeGuide() {
             style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}
           >
             <div className="flex items-center gap-2 mb-4">
-              <ShieldCheck className="w-5 h-5" style={{ color: "#C1604A" }} />
+              <ShieldCheck className="w-5 h-5" style={{ color: "#A84A35" }} />
               <h3 className="text-lg font-bold" style={{ color: "#2C1810" }}>
                 Key Assessment &amp; Integrity Rules (Both Guides)
               </h3>
@@ -175,7 +175,7 @@ export default function IaEeGuide() {
             <ul className="space-y-2.5 text-sm" style={{ color: "#7A5C52" }}>
               {SHARED_IA_RULES.map((rule) => (
                 <li key={rule} className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+                  <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
                   <span>{rule}</span>
                 </li>
               ))}
@@ -188,7 +188,7 @@ export default function IaEeGuide() {
           >
             <div>
               <div className="flex items-center gap-2 mb-3">
-                <BookOpen className="w-5 h-5" style={{ color: "#C1604A" }} />
+                <BookOpen className="w-5 h-5" style={{ color: "#A84A35" }} />
                 <h3 className="text-lg font-bold" style={{ color: "#2C1810" }}>
                   Extended Essay (EE)
                 </h3>
@@ -197,7 +197,7 @@ export default function IaEeGuide() {
                 Independent 4,000-word research essay in Biology, ESS (must integrate natural systems &amp; human societies), or interdisciplinary World Studies — supervised with three RPPF reflections. Cannot duplicate your IA topic or research question.
               </p>
             </div>
-            <p className="mt-4 text-xs" style={{ color: "#A8887E" }}>
+            <p className="mt-4 text-xs" style={{ color: "#8A6A5E" }}>
               Charts, diagrams, data tables, equations, citations, bibliography, and headers are excluded from the 3,000-word IA limit.
             </p>
           </div>

@@ -33,7 +33,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main className="flex-1 w-full">
+      <main id="main-content" className="flex-1 w-full">
         {/* Hero with dual-audience pathways & 3 pillars */}
         <Hero />
 
@@ -49,7 +49,7 @@ export default function Home() {
             <div className="max-w-2xl mb-12">
               <span
                 className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest"
-                style={{ color: "#C1604A" }}
+                style={{ color: "#A84A35" }}
               >
                 <Sparkles className="w-3.5 h-3.5" />
                 Featured This Week
@@ -75,7 +75,7 @@ export default function Home() {
                   <div>
                     <span
                       className="inline-block text-[11px] font-semibold px-3 py-1 rounded-full mb-4"
-                      style={{ background: "#FAEAE4", color: "#C1604A" }}
+                      style={{ background: "#FAEAE4", color: "#A84A35" }}
                     >
                       {item.badge}
                     </span>
@@ -84,7 +84,7 @@ export default function Home() {
                     </h3>
                     <p
                       className="text-xs font-semibold uppercase tracking-wide mt-1"
-                      style={{ color: "#A8887E" }}
+                      style={{ color: "#8A6A5E" }}
                     >
                       {item.topic}
                     </p>
@@ -139,11 +139,11 @@ export default function Home() {
                     className="w-11 h-11 rounded-xl flex items-center justify-center mb-5"
                     style={{ background: "#FAEAE4" }}
                   >
-                    <Compass className="w-5 h-5" style={{ color: "#C1604A" }} />
+                    <Compass className="w-5 h-5" style={{ color: "#A84A35" }} />
                   </div>
                   <span
                     className="text-xs font-semibold uppercase tracking-widest"
-                    style={{ color: "#C1604A" }}
+                    style={{ color: "#A84A35" }}
                   >
                     Featured IA / EE Resource
                   </span>
@@ -185,11 +185,11 @@ export default function Home() {
                     className="w-11 h-11 rounded-xl flex items-center justify-center mb-5"
                     style={{ background: "#FAEAE4" }}
                   >
-                    <Users className="w-5 h-5" style={{ color: "#C1604A" }} />
+                    <Users className="w-5 h-5" style={{ color: "#A84A35" }} />
                   </div>
                   <span
                     className="text-xs font-semibold uppercase tracking-widest"
-                    style={{ color: "#C1604A" }}
+                    style={{ color: "#A84A35" }}
                   >
                     Teacher Resource of the Month
                   </span>
@@ -232,7 +232,7 @@ export default function Home() {
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <span
               className="text-xs font-semibold uppercase tracking-widest"
-              style={{ color: "#C1604A" }}
+              style={{ color: "#A84A35" }}
             >
               About the Hub
             </span>
@@ -254,7 +254,7 @@ export default function Home() {
                 className="inline-flex items-center gap-1.5 px-6 py-3 rounded-xl border text-sm font-semibold transition-colors hover:border-[#C1604A]"
                 style={{ borderColor: "#E8D5C8", background: "#FFFFFF", color: "#2C1810" }}
               >
-                About Monika &amp; Teaching Philosophy <ArrowRight className="w-4 h-4" style={{ color: "#C1604A" }} />
+                About Monika &amp; Teaching Philosophy <ArrowRight className="w-4 h-4" style={{ color: "#A84A35" }} />
               </Link>
               <Link
                 href="/premium"
@@ -281,7 +281,7 @@ export default function Home() {
               <Link
                 href="/about#contact"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold whitespace-nowrap hover:gap-2 transition-all"
-                style={{ color: "#C1604A" }}
+                style={{ color: "#A84A35" }}
               >
                 Contact &amp; collaborate <ArrowRight className="w-4 h-4" />
               </Link>

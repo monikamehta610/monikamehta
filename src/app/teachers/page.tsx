@@ -55,11 +55,11 @@ export default function TeachersPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         {/* Hero */}
         <section className="py-14 sm:py-18" style={{ background: "#FDF8F3" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+            <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
               For Teachers · The IB Educator Toolkit
             </span>
             <h1
@@ -104,7 +104,7 @@ export default function TeachersPage() {
         <section className="py-20 border-t" style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-8">
             <div className="max-w-2xl">
-              <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+              <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
                 Signature Feature
               </span>
               <h2 className="mt-3 text-3xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
@@ -147,7 +147,7 @@ export default function TeachersPage() {
                           target="_blank"
                           rel="noopener noreferrer"
                           className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold hover:underline"
-                          style={{ color: "#C1604A" }}
+                          style={{ color: "#A84A35" }}
                         >
                           Open {row.bioTopic} slides <ArrowRight className="w-3 h-3" />
                         </a>
@@ -159,7 +159,7 @@ export default function TeachersPage() {
                           target="_blank"
                           rel="noopener noreferrer"
                           className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold hover:underline"
-                          style={{ color: "#C1604A" }}
+                          style={{ color: "#A84A35" }}
                         >
                           Open {row.essTopic} slides <ArrowRight className="w-3 h-3" />
                         </a>

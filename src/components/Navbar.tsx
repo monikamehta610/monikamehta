@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
+import GlobalSearch from "@/components/GlobalSearch";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -85,8 +86,11 @@ export default function Navbar() {
           })}
         </nav>
 
-        {/* Mobile menu toggle */}
-        <button
+        <div className="flex items-center gap-2">
+          <GlobalSearch />
+
+          {/* Mobile menu toggle */}
+          <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
@@ -97,9 +101,10 @@ export default function Navbar() {
             color: "#2C1810",
             background: "#FFFFFF",
           }}
-        >
-          {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
-        </button>
+          >
+            {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile navigation drawer */}

@@ -68,7 +68,7 @@ export default function Experience() {
     <section id="experience" className="py-24 border-t" style={{ background: "#F5EDE3", borderColor: "#E8D5C8" }}>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-14">
-          <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>Career Timeline</span>
+          <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>Career Timeline</span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
             Work Experience
           </h2>
@@ -87,7 +87,7 @@ export default function Experience() {
                 style={{
                   background: "#FFFFFF",
                   border: "1px solid #E8D5C8",
-                  color: "#A8887E",
+                  color: "#8A6A5E",
                 }}
               >
                 <Briefcase className="w-4 h-4" />
@@ -102,9 +102,9 @@ export default function Experience() {
                     <h3 className="text-xl font-bold" style={{ color: "#2C1810" }}>
                       {job.title}
                     </h3>
-                    <p className="text-sm font-semibold" style={{ color: "#C1604A" }}>
+                    <p className="text-sm font-semibold" style={{ color: "#A84A35" }}>
                       {job.company}{" "}
-                      <span className="text-xs font-normal" style={{ color: "#A8887E" }}>
+                      <span className="text-xs font-normal" style={{ color: "#8A6A5E" }}>
                         | {job.location}
                       </span>
                     </p>
@@ -112,7 +112,7 @@ export default function Experience() {
 
                   <span
                     className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-semibold border w-fit"
-                    style={{ background: "#FAEAE4", color: "#C1604A", borderColor: "#E8D5C8" }}
+                    style={{ background: "#FAEAE4", color: "#A84A35", borderColor: "#E8D5C8" }}
                   >
                     <Calendar className="w-3.5 h-3.5" />
                     {job.period}

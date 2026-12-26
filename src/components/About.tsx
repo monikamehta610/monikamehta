@@ -63,7 +63,7 @@ export default function About() {
 
         {/* Section heading */}
         <div className="max-w-2xl mb-14">
-          <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+          <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
             Background
           </span>
           <h2
@@ -116,7 +116,7 @@ export default function About() {
                         className="w-8 h-8 rounded-lg flex items-center justify-center"
                         style={{ background: "#FAEAE4" }}
                       >
-                        <Icon className="w-4 h-4" style={{ color: "#C1604A" }} />
+                        <Icon className="w-4 h-4" style={{ color: "#A84A35" }} />
                       </div>
                       <h4 className="text-sm font-semibold leading-tight" style={{ color: "#2C1810" }}>
                         {category.title}
@@ -126,7 +126,7 @@ export default function About() {
                       {category.skills.map((skill) => (
                         <span
                           key={skill}
-                          className="px-2.5 py-1 rounded-lg text-xs font-medium border transition-colors hover:border-[#C1604A] hover:text-[#C1604A]"
+                          className="px-2.5 py-1 rounded-lg text-xs font-medium border transition-colors hover:border-[#C1604A] hover:text-[#A84A35]"
                           style={{ background: "#FFFFFF", borderColor: "#E8D5C8", color: "#7A5C52" }}
                         >
                           {skill}

@@ -86,3 +86,28 @@
   border-color: #C1604A;
   box-shadow: 0 8px 24px rgba(193, 96, 74, 0.08);
 }
+
+/* Accessibility: visible keyboard focus and a skip link */
+:focus-visible {
+  outline: 3px solid #0A6EBD;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background: #2C1810;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}

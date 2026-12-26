@@ -114,7 +114,7 @@ export default function CoursesLayout({ children }: { children: React.ReactNode 
         </nav>
       </header>
 
-      <main>{children}</main>
+      <main id="main-content">{children}</main>
 
       <footer
         style={{

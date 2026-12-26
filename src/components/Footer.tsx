@@ -33,7 +33,7 @@ export default function Footer() {
                 </span>
               </div>
             </Link>
-            <p className="text-xs font-semibold uppercase tracking-widest pt-1" style={{ color: "#C1604A" }}>
+            <p className="text-xs font-semibold uppercase tracking-widest pt-1" style={{ color: "#A84A35" }}>
               Understand. Investigate. Connect.
             </p>
             <p className="text-sm leading-relaxed max-w-sm" style={{ color: "#7A5C52" }}>
@@ -56,7 +56,7 @@ export default function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="transition-colors hover:text-[#C1604A]"
+                    className="transition-colors hover:text-[#A84A35]"
                     style={{ color: "#7A5C52" }}
                   >
                     {item.label}
@@ -81,7 +81,7 @@ export default function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="transition-colors hover:text-[#C1604A]"
+                    className="transition-colors hover:text-[#A84A35]"
                     style={{ color: "#7A5C52" }}
                   >
                     {item.label}
@@ -105,7 +105,7 @@ export default function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="transition-colors hover:text-[#C1604A]"
+                    className="transition-colors hover:text-[#A84A35]"
                     style={{ color: "#7A5C52" }}
                   >
                     {item.label}
@@ -117,7 +117,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-center sm:text-left" style={{ color: "#A8887E" }}>
+          <p className="text-xs text-center sm:text-left" style={{ color: "#8A6A5E" }}>
             © {new Date().getFullYear()} Monika Mehta · IB Science Learning Hub · All rights reserved.
           </p>
           <a
@@ -125,7 +125,7 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs font-medium transition-colors hover:underline"
-            style={{ color: "#C1604A" }}
+            style={{ color: "#A84A35" }}
           >
             YouTube Channel
           </a>

@@ -41,6 +41,7 @@
   .calc-box{background:var(--blue-light);border:1px solid #B8DCF2;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0;font-family:'Sora',monospace;font-size:.9rem;line-height:1.8}
   @media(max-width:640px){.slide{padding:2rem 1.2rem 6rem}h1{font-size:1.7rem}h2{font-size:1.3rem}.cover h1{font-size:1.9rem}.cover .stat-num{font-size:1.5rem}.compare-grid{grid-template-columns:1fr}.tbl{font-size:.8rem}.tbl th,.tbl td{padding:.45rem .5rem}.nav-dots{max-width:45%}.nav-dot{width:6px;height:6px}.nav-dot.active{width:14px}.cover-img{height:28vh}}
 </style>
+<link rel="stylesheet" href="/slides/site-enhance.css">
 </head>
 <body>
 <div class="progress-bar" id="progressBar"></div>
@@ -428,5 +429,6 @@ document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowD
 let ts=0;document.addEventListener('touchstart',e=>{ts=e.changedTouches[0].screenX},{passive:true});document.addEventListener('touchend',e=>{const d=ts-e.changedTouches[0].screenX;if(Math.abs(d)>60){d>0?goTo(cur+1):goTo(cur-1)}},{passive:true});
 upd();
 </script>
+<script src="/slides/site-enhance.js" defer></script>
 </body>
 </html>

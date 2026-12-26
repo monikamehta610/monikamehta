@@ -83,7 +83,7 @@ export default function Contact() {
         <div className="max-w-2xl mb-12">
           <span
             className="text-xs font-semibold uppercase tracking-widest"
-            style={{ color: "#C1604A" }}
+            style={{ color: "#A84A35" }}
           >
             Connect &amp; Collaborate
           </span>
@@ -120,10 +120,10 @@ export default function Contact() {
               {/* Email */}
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
-                  <Mail className="w-4 h-4" style={{ color: "#C1604A" }} />
+                  <Mail className="w-4 h-4" style={{ color: "#A84A35" }} />
                   <span
                     className="text-xs font-semibold uppercase tracking-wide"
-                    style={{ color: "#A8887E" }}
+                    style={{ color: "#8A6A5E" }}
                   >
                     Email
                   </span>
@@ -132,7 +132,7 @@ export default function Contact() {
                   <a
                     href={`mailto:${decodedEmail}`}
                     className="text-sm font-medium break-all hover:underline"
-                    style={{ color: "#C1604A" }}
+                    style={{ color: "#A84A35" }}
                   >
                     {decodedEmail}
                   </a>
@@ -140,7 +140,7 @@ export default function Contact() {
                   <button
                     type="button"
                     onClick={() => setShowEmail(true)}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold border rounded-lg px-3 py-1.5 transition-colors hover:border-[#C1604A] hover:text-[#C1604A] cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold border rounded-lg px-3 py-1.5 transition-colors hover:border-[#C1604A] hover:text-[#A84A35] cursor-pointer"
                     style={{ borderColor: "#E8D5C8", color: "#7A5C52" }}
                   >
                     <Eye className="w-3.5 h-3.5" />
@@ -152,10 +152,10 @@ export default function Contact() {
               {/* Phone */}
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
-                  <Phone className="w-4 h-4" style={{ color: "#C1604A" }} />
+                  <Phone className="w-4 h-4" style={{ color: "#A84A35" }} />
                   <span
                     className="text-xs font-semibold uppercase tracking-wide"
-                    style={{ color: "#A8887E" }}
+                    style={{ color: "#8A6A5E" }}
                   >
                     Phone
                   </span>
@@ -164,7 +164,7 @@ export default function Contact() {
                   <a
                     href={`tel:${decodedPhone.replace(/[^0-9+]/g, "")}`}
                     className="text-sm font-medium hover:underline"
-                    style={{ color: "#C1604A" }}
+                    style={{ color: "#A84A35" }}
                   >
                     {decodedPhone}
                   </a>
@@ -172,7 +172,7 @@ export default function Contact() {
                   <button
                     type="button"
                     onClick={() => setShowPhone(true)}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold border rounded-lg px-3 py-1.5 transition-colors hover:border-[#C1604A] hover:text-[#C1604A] cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold border rounded-lg px-3 py-1.5 transition-colors hover:border-[#C1604A] hover:text-[#A84A35] cursor-pointer"
                     style={{ borderColor: "#E8D5C8", color: "#7A5C52" }}
                   >
                     <Eye className="w-3.5 h-3.5" />
@@ -184,11 +184,11 @@ export default function Contact() {
 
             <div
               className="flex items-start gap-2 pt-5 border-t text-xs"
-              style={{ borderColor: "#E8D5C8", color: "#A8887E" }}
+              style={{ borderColor: "#E8D5C8", color: "#8A6A5E" }}
             >
               <ShieldCheck
                 className="w-4 h-4 flex-shrink-0 mt-0.5"
-                style={{ color: "#C1604A" }}
+                style={{ color: "#A84A35" }}
               />
               <span>Contact details protected from web scrapers.</span>
             </div>
@@ -205,7 +205,7 @@ export default function Contact() {
                   className="w-14 h-14 rounded-full flex items-center justify-center"
                   style={{ background: "#FAEAE4" }}
                 >
-                  <CheckCircle2 className="w-7 h-7" style={{ color: "#C1604A" }} />
+                  <CheckCircle2 className="w-7 h-7" style={{ color: "#A84A35" }} />
                 </div>
                 <div>
                   <h4 className="text-xl font-semibold" style={{ color: "#2C1810" }}>
@@ -218,7 +218,7 @@ export default function Contact() {
                 <button
                   type="button"
                   onClick={() => setStatus("idle")}
-                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl border text-sm font-semibold transition-colors hover:border-[#C1604A] hover:text-[#C1604A] cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl border text-sm font-semibold transition-colors hover:border-[#C1604A] hover:text-[#A84A35] cursor-pointer"
                   style={{ borderColor: "#E8D5C8", color: "#7A5C52" }}
                 >
                   Send Another Message

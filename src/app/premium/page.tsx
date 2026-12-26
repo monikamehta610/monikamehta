@@ -39,11 +39,11 @@ export default function PremiumPage() {
   return (
     <>
       <Navbar />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         {/* Hero */}
         <section className="py-16 sm:py-20" style={{ background: "#FDF8F3" }}>
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#C1604A" }}>
+            <span className="text-xs font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
               Open-Access Core · Future Offerings
             </span>
             <h1
@@ -70,7 +70,7 @@ export default function PremiumPage() {
                 <div>
                   <span
                     className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full mb-4"
-                    style={{ background: "#FAEAE4", color: "#C1604A" }}
+                    style={{ background: "#FAEAE4", color: "#A84A35" }}
                   >
                     <CheckCircle2 className="w-3.5 h-3.5" /> Free · Available Now
                   </span>
@@ -83,7 +83,7 @@ export default function PremiumPage() {
                   <ul className="mt-6 space-y-3 text-sm" style={{ color: "#2C1810" }}>
                     {FREE_ITEMS.map((item) => (
                       <li key={item} className="flex items-start gap-2.5">
-                        <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+                        <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -178,7 +178,7 @@ export default function PremiumPage() {
               className="mt-10 rounded-2xl border p-6 flex items-start gap-4"
               style={{ background: "#FDF8F3", borderColor: "#E8D5C8" }}
             >
-              <ShieldCheck className="w-5 h-5 shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
+              <ShieldCheck className="w-5 h-5 shrink-0 mt-0.5" style={{ color: "#A84A35" }} />
               <div className="text-sm leading-relaxed" style={{ color: "#7A5C52" }}>
                 <strong style={{ color: "#2C1810" }}>What stays free forever:</strong> Essential concept explanations, foundational research guidance, basic exam technique, introductory data analysis, and core environmental science knowledge. All future premium items will be original materials or properly licensed — never copyrighted IB examination materials.
               </div>
