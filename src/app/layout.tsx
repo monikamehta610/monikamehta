@@ -10,23 +10,23 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  title: "Monika Mehta | IBDP Biology & ESS Educator",
+  title: "Monika Mehta | IB Science Learning Hub",
   description:
-    "Monika Mehta is an experienced IBDP Biology & ESS Educator with 9+ years of university lecturing and IB instruction. Book a tutoring consultation or explore interactive IB course slides.",
+    "Understand. Investigate. Connect. A free educational resource hub for IBDP Biology and Environmental Systems & Societies (ESS) students and educators.",
   keywords: [
     "Monika Mehta",
+    "IB Science Learning Hub",
     "IBDP Biology",
     "IBDP ESS",
-    "Science Educator",
-    "IB Tutor",
-    "San Jose Educator",
-    "University Lecturer",
+    "Science Education",
+    "IB Resources",
+    "IA and EE Research",
   ],
   authors: [{ name: "Monika Mehta" }],
   openGraph: {
-    title: "Monika Mehta | IBDP Biology & ESS Educator",
+    title: "Monika Mehta | IB Science Learning Hub",
     description:
-      "Expert IBDP instruction, university lecturing, and interactive study resources for IB Environmental Systems & Societies and Biology.",
+      "Free IBDP Biology and ESS interactive slide decks, IA & EE research guidance, and teaching resources for students and educators.",
     type: "website",
   },
 };

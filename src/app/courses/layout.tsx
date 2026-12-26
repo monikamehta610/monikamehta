@@ -52,7 +52,7 @@ export default function CoursesLayout({ children }: { children: React.ReactNode 
           }}
         >
           <ArrowLeft size={14} />
-          Portfolio
+          IB Science Hub
         </Link>
 
         {/* Brand */}
@@ -70,7 +70,19 @@ export default function CoursesLayout({ children }: { children: React.ReactNode 
         </Link>
 
         {/* Subject pills */}
-        <nav style={{ display: "flex", gap: "0.625rem" }}>
+        <nav style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
+          <Link
+            href="/students"
+            style={{
+              fontSize: "0.75rem",
+              fontWeight: 500,
+              color: "#6f6a64",
+              padding: "4px 8px",
+              textDecoration: "none",
+            }}
+          >
+            For Students
+          </Link>
           <Link
             href="/courses/ess"
             style={{
@@ -114,7 +126,7 @@ export default function CoursesLayout({ children }: { children: React.ReactNode 
           marginTop: "3rem",
         }}
       >
-        © {new Date().getFullYear()} Monika Mehta · IBDP Science Educator ·{" "}
+        © {new Date().getFullYear()} Monika Mehta · IB Science Learning Hub ·{" "}
         <Link href="/" style={{ color: "#5a7d65", textDecoration: "none" }}>
           monikamehta.pages.dev
         </Link>

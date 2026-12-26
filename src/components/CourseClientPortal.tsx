@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useMemo, useEffect } from "react";
-import Link from "next/link";
 import {
   ArrowRight,
   Search,
@@ -15,6 +14,7 @@ import {
 } from "lucide-react";
 import { Course, Slide } from "@/data/courses";
 import { YouTubeLink } from "@/components/YouTubeLink";
+import { SUBJECT_ASSESSMENT_SPECS, SHARED_IA_RULES } from "@/data/ia-guides";
 
 // ── Design tokens ─────────────────────────────────────────────
 const S = {
@@ -32,8 +32,8 @@ const S = {
   shadowMd: "0 4px 16px rgba(193,96,74,0.08)",
 };
 
-// ── Practice Questions data ────────────────────────────────────
-const PRACTICE_QUESTIONS = [
+// ── Practice Questions data (strictly separated by subject) ────
+const ESS_PRACTICE_QUESTIONS = [
   {
     id: "p1-case-study",
     title: "Paper 1: Case Study Analysis & Data Strategy",
@@ -79,73 +79,80 @@ const PRACTICE_QUESTIONS = [
   },
 ];
 
-// ── IA Criteria data ─────────────────────────────────────────
-const IA_CRITERIA = [
+const BIOLOGY_PRACTICE_QUESTIONS = [
   {
-    title: "1. Identifying Context",
-    marks: "6 marks",
-    focus: "Environmental issue, Research Question, Local/Global Context",
-    checkpoints: [
-      "Formulate a focused, quantitative Research Question.",
-      "Explicitly state the environmental issue and its ecological/societal relevance.",
-      "Connect the local study site to broader ESS concepts.",
+    id: "bio-p1b-data",
+    title: "Paper 1B: Data-Based Experimental Questions",
+    type: "Paper 1B Guide",
+    description: "Strategies for experimental analysis, error bars, and NOS evaluation across Themes A–D (SL 25 marks · HL 35 marks).",
+    tips: [
+      "State trends quantitatively using specific axis values and correct SI units.",
+      "Always link overlapping SD/SE error bars carefully when evaluating differences.",
+      "Describe osmosis in terms of solute concentration (hypotonic → hypertonic) or water potential (HL).",
+      "Separate correlation from causation before supporting a biological hypothesis.",
+    ],
+    questions: [
+      {
+        q: "Outline how standard error (SE) error bars can be used to evaluate whether two plant tissue treatments differ significantly in mass change. [3 marks]",
+        ms: "1. SE indicates precision of the estimated mean across replicate trials.\n2. Larger SE bars indicate greater variability/lower reliability around the mean.\n3. Non-overlapping error bars suggest a likely difference between group means, while wide overlap suggests differences may be due to chance (formal test such as t-test needed to confirm statistical significance).",
+      },
+      {
+        q: "Distinguish between random errors and systematic errors when measuring enzyme reaction rate using a gas pressure sensor. [2 marks]",
+        ms: "1. Random errors vary unpredictably between trials (e.g. slight timing lag or biological variability), reducing precision and addressed by increasing repeats.\n2. Systematic errors shift all readings consistently in one direction (e.g. miscalibrated sensor offset), reducing accuracy and addressed by recalibration/zeroing.",
+      },
     ],
   },
   {
-    title: "2. Planning",
-    marks: "6 marks",
-    focus: "Methodology, Variable Control, Safety & Ethics",
-    checkpoints: [
-      "Identify IV, DV, and at least 5 Controlled Variables.",
-      "Provide a clear, step-by-step methodology allowing exact replication.",
-      "Detail environmental safety, ethics, and risk assessment.",
+    id: "bio-p2-extended",
+    title: "Paper 2 Section B: Extended-Response Structure",
+    type: "Paper 2 Guide",
+    description: "Structuring linked conceptual responses for the 2025 Biology syllabus (SL: 1 of 2, 16 marks · HL: 2 of 3, 32 marks).",
+    tips: [
+      "Match your depth directly to the command term (Outline vs Describe vs Explain vs Evaluate).",
+      "Organize longer responses with clear mini-headings or logical sequence steps.",
+      "Connect molecules → cells → organisms → ecosystems where linking concepts apply.",
+    ],
+    questions: [
+      {
+        q: "Explain how water's polarity and hydrogen bonding support transport and metabolic functions in living organisms. [6 marks]",
+        ms: "Include hydrogen bonding between partial positive H and partial negative O atoms; cohesion (transpiration pull under tension in xylem + surface tension); adhesion (capillary action in soil and cell walls); solvent properties for hydrophilic molecules/enzymes in aqueous metabolism; and contrast with hydrophobic/insoluble molecules where relevant.",
+      },
+      {
+        q: "Compare and contrast mitosis and meiosis in eukaryotic organisms. [6 marks]",
+        ms: "Similarities: DNA replication occurs prior; condensation using histones; spindle microtubules move chromosomes; produce new nuclei before cytokinesis.\nDifferences: 1 division vs 2 divisions; 2 diploid genetically identical nuclei vs 4 haploid genetically varied nuclei; crossing over & random orientation of bivalents occur only in meiosis.",
+      },
     ],
   },
-  {
-    title: "3. Analysis",
-    marks: "6 marks",
-    focus: "Raw Data Processing, Statistical Testing & Graphs",
-    checkpoints: [
-      "Present raw data tables with units, uncertainties (±), and clear headings.",
-      "Process data (Mean, SD, Spearman's Rank or Chi-Squared test).",
-      "Include trendlines and statistical significance interpretation (p-value).",
-    ],
-  },
-  {
-    title: "4. Evaluation",
-    marks: "6 marks",
-    focus: "Conclusion, Strengths, Weaknesses & Solutions",
-    checkpoints: [
-      "State a clear conclusion answering your exact Research Question.",
-      "Evaluate methodological limitations (systematic vs random errors).",
-      "Propose realistic, specific improvements and extension investigations.",
-    ],
-  },
-];
-
-const SAMPLE_IA_TOPICS = [
-  "Effect of microplastic concentration on freshwater Daphnia magna heart rate and mortality.",
-  "Investigating the correlation between lichen diversity and distance from an industrial factory.",
-  "Impact of soil compaction on water infiltration rates across three contrasting land-use zones.",
-  "Comparative analysis of nitrate & phosphate runoff levels upstream vs downstream of agricultural fields.",
-  "Evaluating the effect of household greywater reuse on plant germination and soil salinity.",
 ];
 
 // ── Component ────────────────────────────────────────────────
 export default function CourseClientPortal({ course }: { course: Course }) {
+  const isBiology = course.slug === "biology";
+  const spec = SUBJECT_ASSESSMENT_SPECS[isBiology ? "biology" : "ess"];
+  const practiceSets = isBiology ? BIOLOGY_PRACTICE_QUESTIONS : ESS_PRACTICE_QUESTIONS;
   const [activeTab, setActiveTab] = useState<"slides" | "questions" | "ia-ee">("slides");
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedUnit, setSelectedUnit] = useState<string>("all");
   const [selectedLevel, setSelectedLevel] = useState<"all" | "SL" | "HL">("all");
-  const [expandedQuestion, setExpandedQuestion] = useState<string | null>("p1-case-study");
+  const [expandedQuestion, setExpandedQuestion] = useState<string | null>(
+    isBiology ? "bio-p1b-data" : "p1-case-study"
+  );
 
   useEffect(() => {
-    const hash = window.location.hash;
-    if (hash === "#ia-guide" || hash === "#ee-guide") {
-      setActiveTab("ia-ee");
-    } else if (hash === "#questions") {
-      setActiveTab("questions");
-    }
+    const applyHash = () => {
+      const hash = window.location.hash;
+      if (hash === "#ia-guide" || hash === "#ee-guide") {
+        setActiveTab("ia-ee");
+      } else if (hash === "#questions") {
+        setActiveTab("questions");
+      }
+    };
+    const timer = window.setTimeout(applyHash, 0);
+    window.addEventListener("hashchange", applyHash);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("hashchange", applyHash);
+    };
   }, []);
 
   const unitList = useMemo(() => {
@@ -233,7 +240,7 @@ export default function CourseClientPortal({ course }: { course: Course }) {
               padding: "3px 10px", borderRadius: 9999,
               border: `1px solid ${S.border}`,
             }}>
-              IB DP Curriculum · First Assessment 2026
+              IB DP Curriculum · {spec.firstAssessment}
             </span>
             <h1 style={{
               fontSize: "clamp(1.75rem, 4vw, 2.25rem)",
@@ -300,7 +307,10 @@ export default function CourseClientPortal({ course }: { course: Course }) {
                 padding: "0.75rem 1.25rem",
                 borderRadius: "10px 10px 0 0",
                 fontSize: "0.875rem", fontWeight: active ? 700 : 500,
-                border: "none", cursor: "pointer",
+                borderTop: "none",
+                borderLeft: "none",
+                borderRight: "none",
+                cursor: "pointer",
                 background: active ? S.white : "transparent",
                 color: active ? S.accent : S.fgMuted,
                 borderBottom: active ? `2px solid ${S.accent}` : "2px solid transparent",
@@ -444,9 +454,9 @@ export default function CourseClientPortal({ course }: { course: Course }) {
                       );
                       if (isCS) return <div key={slide.slug}>{card}</div>;
                       return (
-                        <Link key={slide.slug} href={slide.htmlFile!} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
+                        <a key={slide.slug} href={slide.htmlFile!} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
                           {card}
-                        </Link>
+                        </a>
                       );
                     })}
                   </div>
@@ -467,15 +477,19 @@ export default function CourseClientPortal({ course }: { course: Course }) {
             <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.5rem" }}>
               <Brain size={18} style={{ color: S.accent }} />
               <h2 style={{ fontSize: "1.125rem", fontWeight: 700, color: S.fg, margin: 0 }}>
-                IB DP ESS Exam Questions & Frameworks
+                {isBiology
+                  ? "IB DP Biology Exam Questions & Frameworks (2025)"
+                  : "IB DP ESS Exam Questions & Frameworks (2026)"}
               </h2>
             </div>
             <p style={{ color: S.fgMuted, fontSize: "0.875rem", lineHeight: 1.7, margin: 0 }}>
-              Master Paper 1 case study synthesis and Paper 2 extended response 9-mark essay structures.
+              {isBiology
+                ? "Master Paper 1B experimental data analysis and Paper 2 Section B extended-response structures."
+                : "Master Paper 1 case study synthesis and Paper 2 extended response 9-mark essay structures."}
             </p>
           </div>
 
-          {PRACTICE_QUESTIONS.map((set) => {
+          {practiceSets.map((set) => {
             const isExp = expandedQuestion === set.id;
             return (
               <div key={set.id} style={{
@@ -539,11 +553,14 @@ export default function CourseClientPortal({ course }: { course: Course }) {
             <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.5rem" }}>
               <Award size={20} style={{ color: S.accent }} />
               <h2 style={{ fontSize: "1.125rem", fontWeight: 700, color: S.fg, margin: 0 }}>
-                ESS Internal Assessment (IA) & Extended Essay (EE) Portal
+                {spec.shortName} Internal Assessment: {spec.iaTitle}
               </h2>
             </div>
             <p style={{ color: S.fgMuted, fontSize: "0.875rem", lineHeight: 1.7, margin: 0 }}>
-              Assessment criteria breakdowns and topic ideas for a Level 7 Individual Investigation (25% of final grade).
+              Aligned to the official {spec.guideVersionNote} ({spec.firstAssessment}). Duration: <strong>{spec.iaDuration}</strong> · Word limit: <strong>{spec.iaWordLimit}</strong> · Weighting: <strong>SL {spec.iaWeightingSL} / HL {spec.iaWeightingHL}</strong> · Total: <strong>{spec.iaTotalMarks} marks</strong>.
+            </p>
+            <p style={{ color: S.fgSubtle, fontSize: "0.8rem", lineHeight: 1.6, margin: "0.65rem 0 0 0" }}>
+              Required start-of-report details: {spec.headerDetails.join(" · ")}. {spec.collaborativeRule}
             </p>
           </div>
 
@@ -551,20 +568,24 @@ export default function CourseClientPortal({ course }: { course: Course }) {
           <div id="ia-guide">
             <h3 style={{ fontSize: "1rem", fontWeight: 700, color: S.fg, marginBottom: "1rem", display: "flex", alignItems: "center", gap: "0.5rem" }}>
               <CheckCircle2 size={16} style={{ color: S.accent }} />
-              The Four ESS IA Criteria — Total: 24 Marks
+              {spec.criteria.length} {spec.shortName} IA Criteria — Total: {spec.iaTotalMarks} Marks ({spec.firstAssessment})
             </h3>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(420px, 1fr))", gap: "0.875rem" }}>
-              {IA_CRITERIA.map((crit) => (
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(360px, 1fr))", gap: "0.875rem" }}>
+              {spec.criteria.map((crit) => (
                 <div key={crit.title} style={{ background: S.white, border: `1px solid ${S.border}`, borderRadius: 14, padding: "1.25rem", boxShadow: S.shadow }}>
-                  <div style={{ display: "flex", alignItems: "baseline", gap: "0.5rem", marginBottom: "0.25rem" }}>
-                    <h4 style={{ fontSize: "0.9rem", fontWeight: 700, color: S.accent, margin: 0 }}>{crit.title}</h4>
-                    <span style={{ fontSize: "0.7rem", color: S.fgSubtle, fontWeight: 600 }}>({crit.marks})</span>
+                  <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "0.5rem", marginBottom: "0.25rem" }}>
+                    <h4 style={{ fontSize: "0.9rem", fontWeight: 700, color: S.accent, margin: 0 }}>
+                      {isBiology ? crit.title : `Criterion ${crit.code}: ${crit.title}`}
+                    </h4>
+                    <span style={{ fontSize: "0.7rem", color: S.fgSubtle, fontWeight: 600 }}>
+                      {crit.marks} marks{crit.weightingNote ? ` · ${crit.weightingNote}` : ""}
+                    </span>
                   </div>
                   <p style={{ fontSize: "0.8125rem", color: S.fg, fontWeight: 600, margin: "0 0 0.75rem 0" }}>
                     Focus: {crit.focus}
                   </p>
                   <ul style={{ margin: 0, paddingLeft: "1.2rem", color: S.fgMuted, fontSize: "0.8rem", lineHeight: 1.65 }}>
-                    {crit.checkpoints.map((cp, i) => <li key={i} style={{ marginBottom: "0.2rem" }}>{cp}</li>)}
+                    {crit.checkpoints.map((cp, i) => <li key={i} style={{ marginBottom: "0.25rem" }}>{cp}</li>)}
                   </ul>
                 </div>
               ))}
@@ -575,15 +596,18 @@ export default function CourseClientPortal({ course }: { course: Course }) {
           <div id="ee-guide" style={{ background: S.white, border: `1px solid ${S.border}`, borderRadius: 16, padding: "1.5rem", boxShadow: S.shadow }}>
             <h3 style={{ fontSize: "1rem", fontWeight: 700, color: S.fg, margin: "0 0 1rem 0", display: "flex", alignItems: "center", gap: "0.5rem" }}>
               <Lightbulb size={16} style={{ color: S.accent }} />
-              High-Scoring Sample ESS IA Research Questions
+              Sample {spec.shortName} IA Research Questions
             </h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-              {SAMPLE_IA_TOPICS.map((topic, i) => (
+              {spec.sampleRQs.map((topic, i) => (
                 <div key={i} style={{ background: S.bg, border: `1px solid ${S.border}`, borderRadius: 10, padding: "0.75rem 1rem", fontSize: "0.85rem", color: S.fg, display: "flex", alignItems: "center", gap: "0.75rem" }}>
                   <span style={{ fontWeight: 700, color: S.accent, fontSize: "0.75rem", minWidth: 20 }}>#{i + 1}</span>
                   <span>{topic}</span>
                 </div>
               ))}
+            </div>
+            <div style={{ marginTop: "1rem", paddingTop: "1rem", borderTop: `1px solid ${S.border}`, fontSize: "0.78rem", color: S.fgMuted, lineHeight: 1.6 }}>
+              <strong style={{ color: S.fg }}>Key reminders:</strong> {SHARED_IA_RULES.join(" ")} Excluded from the 3,000-word limit: {spec.wordCountExclusions.join(", ")}.
             </div>
           </div>
         </div>

@@ -1,13 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, Phone, Calendar, Send, CheckCircle2, Eye, ShieldCheck, ArrowRight } from "lucide-react";
+import { Mail, Phone, Send, CheckCircle2, Eye, ShieldCheck, ArrowRight } from "lucide-react";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    subject: "Tutoring / Lecturing Inquiry",
+    subject: "Educator Collaboration",
     message: "",
   });
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
@@ -43,11 +43,11 @@ export default function Contact() {
     const body = encodeURIComponent(
       `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
     );
-    
+
     window.location.href = `mailto:${decodedEmail}?subject=${subject}&body=${body}`;
 
     setStatus("success");
-    setFormData({ name: "", email: "", subject: "Tutoring / Lecturing Inquiry", message: "" });
+    setFormData({ name: "", email: "", subject: "Educator Collaboration", message: "" });
   };
 
   const inputStyle = {
@@ -75,57 +75,44 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="py-24 border-t"
+      className="py-20 border-t"
       style={{ background: "#FFFFFF", borderColor: "#E8D5C8" }}
     >
       <div className="max-w-5xl mx-auto px-6 lg:px-8">
-
         {/* Section heading */}
-        <div className="max-w-2xl mb-14">
+        <div className="max-w-2xl mb-12">
           <span
             className="text-xs font-semibold uppercase tracking-widest"
             style={{ color: "#C1604A" }}
           >
-            Get in Touch
+            Connect &amp; Collaborate
           </span>
           <h2
             className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight leading-tight"
             style={{ color: "#2C1810" }}
           >
-            Ready to Elevate Your IB Results?
+            Get in Touch with the Hub
           </h2>
           <p
             className="mt-4 text-base leading-relaxed"
             style={{ color: "#7A5C52", lineHeight: "1.7" }}
           >
-            Schedule a free 15-minute consultation to discuss IBDP Biology & ESS tutoring, IA guidance, or university lecturing collaborations.
+            Questions about a resource, ideas for the Science Journal, or educator collaboration proposals are always welcome.
           </p>
-          <a
-            href="#contact-form"
-            className="inline-flex items-center gap-2 mt-5 px-5 py-2.5 rounded-xl text-white font-semibold text-sm transition-opacity hover:opacity-90"
-            style={{ background: "#C1604A" }}
-          >
-            <Calendar className="w-4 h-4" />
-            Book a Free 15-Min Call
-          </a>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-7" id="contact-form">
-
           {/* Left: Contact details */}
           <div
             className="md:col-span-4 p-8 rounded-2xl border flex flex-col gap-8"
             style={{ background: "#FDF8F3", borderColor: "#E8D5C8" }}
           >
             <div className="space-y-2">
-              <h3
-                className="text-lg font-semibold"
-                style={{ color: "#2C1810" }}
-              >
+              <h3 className="text-lg font-semibold" style={{ color: "#2C1810" }}>
                 Direct Contact
               </h3>
               <p className="text-sm leading-relaxed" style={{ color: "#7A5C52" }}>
-                Based in California, USA. Available for online IBDP tutoring worldwide and university lecturing.
+                Based in California, USA. Collaborating with IB Biology and ESS educators and learners worldwide.
               </p>
             </div>
 
@@ -134,7 +121,10 @@ export default function Contact() {
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
                   <Mail className="w-4 h-4" style={{ color: "#C1604A" }} />
-                  <span className="text-xs font-semibold uppercase tracking-wide" style={{ color: "#A8887E" }}>
+                  <span
+                    className="text-xs font-semibold uppercase tracking-wide"
+                    style={{ color: "#A8887E" }}
+                  >
                     Email
                   </span>
                 </div>
@@ -163,7 +153,10 @@ export default function Contact() {
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
                   <Phone className="w-4 h-4" style={{ color: "#C1604A" }} />
-                  <span className="text-xs font-semibold uppercase tracking-wide" style={{ color: "#A8887E" }}>
+                  <span
+                    className="text-xs font-semibold uppercase tracking-wide"
+                    style={{ color: "#A8887E" }}
+                  >
                     Phone
                   </span>
                 </div>
@@ -193,8 +186,11 @@ export default function Contact() {
               className="flex items-start gap-2 pt-5 border-t text-xs"
               style={{ borderColor: "#E8D5C8", color: "#A8887E" }}
             >
-              <ShieldCheck className="w-4 h-4 flex-shrink-0 mt-0.5" style={{ color: "#C1604A" }} />
-              <span>Contact details protected from web scrapers. Replies within 24 hours.</span>
+              <ShieldCheck
+                className="w-4 h-4 flex-shrink-0 mt-0.5"
+                style={{ color: "#C1604A" }}
+              />
+              <span>Contact details protected from web scrapers.</span>
             </div>
           </div>
 
@@ -213,10 +209,10 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="text-xl font-semibold" style={{ color: "#2C1810" }}>
-                    Inquiry Received
+                    Email Draft Ready
                   </h4>
                   <p className="text-sm mt-2" style={{ color: "#7A5C52" }}>
-                    Thank you — Monika will reply to your email within 24 hours.
+                    Your email client should open with your message pre-filled. Thank you for reaching out!
                   </p>
                 </div>
                 <button
@@ -237,7 +233,11 @@ export default function Contact() {
                 {status === "error" && (
                   <div
                     className="p-3 rounded-xl text-xs font-medium border"
-                    style={{ background: "#FEF2F2", borderColor: "#FECACA", color: "#DC2626" }}
+                    style={{
+                      background: "#FEF2F2",
+                      borderColor: "#FECACA",
+                      color: "#DC2626",
+                    }}
                   >
                     {errorMessage}
                   </div>
@@ -245,7 +245,9 @@ export default function Contact() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label htmlFor="name" style={labelStyle}>Full Name *</label>
+                    <label htmlFor="name" style={labelStyle}>
+                      Full Name *
+                    </label>
                     <input
                       type="text"
                       id="name"
@@ -258,7 +260,9 @@ export default function Contact() {
                     />
                   </div>
                   <div>
-                    <label htmlFor="email" style={labelStyle}>Email Address *</label>
+                    <label htmlFor="email" style={labelStyle}>
+                      Email Address *
+                    </label>
                     <input
                       type="email"
                       id="email"
@@ -273,7 +277,9 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label htmlFor="subject" style={labelStyle}>Inquiry Type</label>
+                  <label htmlFor="subject" style={labelStyle}>
+                    Topic
+                  </label>
                   <select
                     id="subject"
                     name="subject"
@@ -281,15 +287,21 @@ export default function Contact() {
                     onChange={handleChange}
                     style={inputStyle}
                   >
-                    <option value="Tutoring / Lecturing Inquiry">IB DP Biology / ESS Tutoring</option>
-                    <option value="University Lecturing">University Lecturing / Teaching</option>
-                    <option value="IA Guidance">Internal Assessment (IA) Mentorship</option>
+                    <option value="Educator Collaboration">Educator Collaboration</option>
+                    <option value="Resource Feedback or Suggestion">
+                      Resource Feedback or Suggestion
+                    </option>
+                    <option value="Science Journal Contribution">
+                      Science Journal Contribution
+                    </option>
                     <option value="General Question">General Question</option>
                   </select>
                 </div>
 
                 <div>
-                  <label htmlFor="message" style={labelStyle}>Message *</label>
+                  <label htmlFor="message" style={labelStyle}>
+                    Message *
+                  </label>
                   <textarea
                     id="message"
                     name="message"
@@ -297,7 +309,7 @@ export default function Contact() {
                     required
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Tell me about your learning goals, target IB grade, or lecture topic..."
+                    placeholder="Share feedback, propose a Science Journal topic, or connect about collaborating..."
                     style={{ ...inputStyle, resize: "vertical" }}
                   />
                 </div>
@@ -309,8 +321,8 @@ export default function Contact() {
                   style={{ background: "#C1604A" }}
                 >
                   <Send className="w-4 h-4" />
-                  {status === "submitting" ? "Sending…" : "Send Consultation Request"}
-                  {status !== "submitting" && <ArrowRight className="w-4 h-4" />}
+                  Compose Email Message
+                  <ArrowRight className="w-4 h-4" />
                 </button>
               </form>
             )}
