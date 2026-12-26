@@ -178,7 +178,7 @@ export default function CoursesHubPage() {
                       <div style={{ fontSize: "1.25rem", fontWeight: 800, color: course.accentColor }}>
                         {planned.length}
                       </div>
-                      <div style={{ fontSize: "0.7rem", color: "#9e9890" }}>planned</div>
+                      <div style={{ fontSize: "0.7rem", color: "#9e9890" }}>in development</div>
                     </div>
                   </div>
 
@@ -198,7 +198,7 @@ export default function CoursesHubPage() {
                         ? published.length === total
                           ? "View all slides"
                           : "View slides"
-                        : "View planned topics"}
+                        : "View topics in development"}
                     </span>
                     <ArrowRight size={15} />
                   </div>

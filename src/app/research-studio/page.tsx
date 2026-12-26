@@ -14,11 +14,11 @@ export const metadata: Metadata = {
 
 const SUBSECTIONS = [
   { title: "Research question lab", desc: "Brainstorming and question refinement.", liveHref: "/courses/ess#ee-guide", liveLabel: "View sample ESS RQs" },
-  { title: "Experimental design", desc: "Variables, controls, and methodology.", status: "Planned" },
-  { title: "Data analysis", desc: "Statistics, graphs, and interpretation.", status: "Planned" },
-  { title: "Scientific writing", desc: "Introduction, results, and discussion.", status: "Planned" },
+  { title: "Experimental design", desc: "Variables, controls, and methodology.", status: "In development" },
+  { title: "Data analysis", desc: "Statistics, graphs, and interpretation.", status: "In development" },
+  { title: "Scientific writing", desc: "Introduction, results, and discussion.", status: "In development" },
   { title: "Evaluation", desc: "Limitations, uncertainty, and improvements.", liveHref: "/courses/ess#ia-guide", liveLabel: "View IA criteria" },
-  { title: "EE research", desc: "Literature research, argument, and academic integrity.", status: "Planned" },
+  { title: "EE research", desc: "Literature research, argument, and academic integrity.", status: "In development" },
 ];
 
 const TOOLS = [
@@ -26,25 +26,25 @@ const TOOLS = [
     icon: Compass,
     title: "Tool 1: Research Question Builder",
     desc: "An interactive guide helping students check their independent variable, dependent variable, measurement method, feasibility, and available data sources.",
-    status: "Planned",
+    status: "In development",
   },
   {
     icon: BarChart3,
     title: "Tool 2: Data Analysis Learning Centre",
     desc: "Tutorials covering mean, median, standard deviation, standard error, uncertainty, correlation/regression, statistical tests, and graph selection — explaining when and why to use each.",
-    status: "Planned",
+    status: "In development",
   },
   {
     icon: ClipboardCheck,
     title: "Tool 3: Scientific Evaluation Guide",
     desc: "Clear distinctions between limitations, sources of error, uncertainty, reliability, validity, and targeted methodological improvements.",
-    status: "Planned",
+    status: "In development",
   },
   {
     icon: FileText,
     title: "Tool 4: Research Skills Library",
     desc: "Structured planning templates for research design, data collection, literature tracking, referencing, and lab notebook organisation.",
-    status: "Planned",
+    status: "In development",
   },
 ];
 
@@ -121,7 +121,7 @@ export default function ResearchStudioPage() {
                         </span>
                       ) : (
                         <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold px-2.5 py-0.5 rounded-full shrink-0" style={{ background: "#FFFFFF", color: "#8A6A5E", border: "1px solid #E8D5C8" }}>
-                          <Clock className="w-3 h-3" /> Planned
+                          <Clock className="w-3 h-3" /> In development
                         </span>
                       )}
                     </div>
@@ -153,7 +153,7 @@ export default function ResearchStudioPage() {
                 Signature research tools
               </h2>
               <p className="mt-2 text-sm sm:text-base" style={{ color: "#7A5C52" }}>
-                Practical interactive tools prioritised over long articles — marked clearly as planned until released.
+                Practical interactive tools prioritised over long articles — marked clearly as in development until released.
               </p>
             </div>
 

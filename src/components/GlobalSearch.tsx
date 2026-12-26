@@ -18,7 +18,7 @@ const PAGE_ITEMS: SearchItem[] = [
   { title: "For Teachers · Educator Toolkit", group: "Hub", href: "/teachers", keywords: "teachers lesson plans practicals toolkit" },
   { title: "Research Studio", group: "Hub", href: "/research-studio", keywords: "IA EE research question data analysis" },
   { title: "Science Journal", group: "Hub", href: "/science-journal", keywords: "journal articles essays" },
-  { title: "Premium (Planned)", group: "Hub", href: "/premium", keywords: "premium pricing free" },
+  { title: "Premium", group: "Hub", href: "/premium", keywords: "premium pricing free" },
   { title: "About Monika", group: "Hub", href: "/about", keywords: "about monika mehta contact collaborate" },
   { title: "All course materials", group: "Courses", href: "/courses", keywords: "courses decks library" },
   { title: "IBDP Biology · all decks", group: "Courses", href: "/courses/biology", keywords: "biology decks slides practice questions" },

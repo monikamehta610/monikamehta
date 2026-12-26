@@ -99,7 +99,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               {[
                 { href: "/about", label: "About Monika" },
-                { href: "/premium", label: "Premium (Planned)" },
+                { href: "/premium", label: "Premium" },
                 { href: "/about#contact", label: "Collaborate" },
               ].map((item) => (
                 <li key={item.href}>

@@ -270,6 +270,26 @@ The "this week" P0 list is implemented on `arena/a5c364f2-monikamehta`. Everythi
 
 **Claims that are judgement, not measured:** persona journeys, time estimates, and severity ratings.
 
+## Round 2: full user-journey pass (Don Norman principles)
+
+No subagent tool was available in this session, so the review applied Don Norman's principles directly, not through a separate agent. Each change is tied to a principle:
+
+| Principle | Problem found | Change |
+|---|---|---|
+| **Signifiers / honest labels** | "Planned", "Coming Soon", and "(Planned)" appeared on about 25 items, in page titles, the footer, and search results. A visitor reads this as an unfinished site. | Renamed to "In development" across the site. Removed "(Planned)" from titles, footer, and search. |
+| **Conceptual model / wayfinding** | A deck had no sense of where it sits in its course. | Each deck's top bar shows the position ("13 of 40") and previous/next topic links. Order comes from `src/data/courses.ts`, generated into `public/slides/deck-order.json` by `scripts/gen-deck-order.mjs` on every build. |
+| **Visibility / feedback** | A deck's first-slide images loaded eagerly even when hidden. | Every deck image is `loading="lazy"`. |
+| **Feedback / performance** | 49 MB of images. | Images resized to a 1400px max edge at quality 80, with metadata stripped: 49 MB to 12 MB, same filenames. |
+| **Error recovery** | Deck links from the 404 page and search pointed nowhere useful. | Previous/next links and the back bar let a visitor recover from a wrong deck. |
+
+**Also checked:** the deck script still runs when topic-link fetching is unavailable, so keyboard and swipe navigation are unaffected.
+
+**Verified:** `tsc` and `eslint` pass. The deck navigation and topic-link tests pass in jsdom on Biology and ESS decks.
+
+**Not verified, and why it matters:** I can't measure how students, teachers, or parents actually feel about the site. A top-notch impression needs real users. Suggested check: give five real students, two teachers, and one parent these tasks, and time each one: (1) find a Biology topic on water, (2) open an ESS IA criteria guide and print it, (3) find a lesson plan for a practical, (4) subscribe to the newsletter, (5) find the next topic after one they've finished.
+
+**Still open:** the three bare fragment decks (`bio-d1-1`, `bio-d2-2`, `bio-d3-1`) need proper styling. Newsletter still uses `mailto:`, which fails on managed Chromebooks. Unsplash hotlinks remain in 48 decks. Button colour contrast needs a brand decision.
+
 ## Appendix — evidence index
 
 - Deck counts: `src/data/courses.ts` — 30 ESS + 40 Bio `htmlFile` entries, 12 YouTube links

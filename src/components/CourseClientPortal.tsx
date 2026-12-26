@@ -438,7 +438,7 @@ export default function CourseClientPortal({ course }: { course: Course }) {
                                 color: S.fgSubtle, background: S.bgSubtle,
                                 padding: "3px 10px", borderRadius: 9999,
                               }}>
-                                Coming Soon
+                                In development
                               </span>
                             ) : (
                               <div style={{

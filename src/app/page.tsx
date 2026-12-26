@@ -261,7 +261,7 @@ export default function Home() {
                 className="inline-flex items-center gap-1.5 px-6 py-3 rounded-xl border text-sm font-semibold transition-colors hover:border-[#C1604A]"
                 style={{ borderColor: "#E8D5C8", background: "transparent", color: "#7A5C52" }}
               >
-                Free vs. Planned Premium
+                Free vs. Premium
               </Link>
             </div>
           </div>

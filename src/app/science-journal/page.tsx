@@ -95,7 +95,7 @@ export default function ScienceJournalPage() {
                   Upcoming Editions
                 </span>
                 <h2 className="mt-3 text-3xl font-bold tracking-tight" style={{ color: "#2C1810" }}>
-                  Planned articles
+                  Articles in development
                 </h2>
                 <p className="mt-2 text-sm sm:text-base" style={{ color: "#7A5C52" }}>
                   First issues are currently in preparation. Suggest a topic or pitch a teaching reflection below.
@@ -125,7 +125,7 @@ export default function ScienceJournalPage() {
                         {article.category}
                       </span>
                       <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold" style={{ color: "#8A6A5E" }}>
-                        <Clock className="w-3 h-3" /> Coming Soon
+                        <Clock className="w-3 h-3" /> In development
                       </span>
                     </div>
                     <h3 className="text-lg font-bold leading-snug" style={{ color: "#2C1810" }}>

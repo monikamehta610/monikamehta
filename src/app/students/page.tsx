@@ -34,13 +34,13 @@ const ESS_CASE_STUDIES = [
 ];
 
 const REVISION_TOOLS = [
-  { title: "Topic checklists", status: "Planned" },
-  { title: "Flashcards", status: "Planned" },
-  { title: "Self-assessment quizzes", status: "Planned" },
-  { title: "IB Command Terms in Practice", status: "Planned" },
-  { title: "Data-based questions", status: "Planned" },
-  { title: "Annotated model responses", status: "Planned" },
-  { title: "Study planning templates", status: "Planned" },
+  { title: "Topic checklists", status: "In development" },
+  { title: "Flashcards", status: "In development" },
+  { title: "Self-assessment quizzes", status: "In development" },
+  { title: "IB Command Terms in Practice", status: "In development" },
+  { title: "Data-based questions", status: "In development" },
+  { title: "Annotated model responses", status: "In development" },
+  { title: "Study planning templates", status: "In development" },
 ];
 
 const COMMAND_TERMS = ["State", "Outline", "Describe", "Explain", "Compare and contrast", "Discuss", "Evaluate"];
@@ -129,13 +129,13 @@ export default function StudentsPage() {
               <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
                 <div>
                   <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
-                    Signature Feature · Short Guides Coming Soon
+                    Signature Feature · Short guides in development
                   </span>
                   <h3 className="text-xl font-bold mt-1" style={{ color: "#2C1810" }}>
                     Biology in 10 Minutes
                   </h3>
                   <p className="text-sm mt-1" style={{ color: "#7A5C52" }}>
-                    Concise explainers of challenging topics are planned. Meanwhile, jump directly into each live slide deck below:
+                    Concise explainers of challenging topics are in development. Meanwhile, jump directly into each live slide deck below:
                   </p>
                 </div>
               </div>
@@ -191,8 +191,8 @@ export default function StudentsPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
                 { label: "Understand", desc: "Topic explanations, systems diagrams, and terminology.", status: "Live in slides" },
-                { label: "Explore", desc: "Real-world case studies and environmental news.", status: "Planned" },
-                { label: "Analyse", desc: "Graphs, data interpretation, and systems thinking.", status: "Planned" },
+                { label: "Explore", desc: "Real-world case studies and environmental news.", status: "In development" },
+                { label: "Analyse", desc: "Graphs, data interpretation, and systems thinking.", status: "In development" },
                 { label: "Apply", desc: "Original exam-style questions and model responses.", status: "Live in portal" },
               ].map((item) => (
                 <div
@@ -207,7 +207,7 @@ export default function StudentsPage() {
                     </div>
                     <p className="text-xs leading-relaxed" style={{ color: "#7A5C52" }}>{item.desc}</p>
                   </div>
-                  <span className="mt-4 inline-block text-[10.5px] font-semibold uppercase tracking-wide" style={{ color: item.status === "Planned" ? "#A8887E" : "#C1604A" }}>
+                  <span className="mt-4 inline-block text-[10.5px] font-semibold uppercase tracking-wide" style={{ color: item.status === "In development" ? "#A8887E" : "#C1604A" }}>
                     {item.status}
                   </span>
                 </div>
@@ -219,14 +219,14 @@ export default function StudentsPage() {
               <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
                 <div>
                   <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
-                    Signature Feature · Coming Soon
+                    Signature Feature · In development
                   </span>
                   <h3 className="text-xl font-bold mt-1" style={{ color: "#2C1810" }}>
                     ESS Case Study of the Month
                   </h3>
                 </div>
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full" style={{ background: "#F5EDE3", color: "#7A5C52" }}>
-                  <Clock className="w-3.5 h-3.5" /> Planned Series
+                  <Clock className="w-3.5 h-3.5" /> Series in development
                 </span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -290,7 +290,7 @@ export default function StudentsPage() {
               >
                 <div>
                   <span className="text-[11px] font-semibold uppercase tracking-widest" style={{ color: "#A84A35" }}>
-                    Coming Soon
+                    In development
                   </span>
                   <h3 className="text-xl font-bold mt-1" style={{ color: "#2C1810" }}>
                     IB Command Terms in Practice

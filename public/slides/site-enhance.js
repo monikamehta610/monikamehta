@@ -21,9 +21,55 @@
     bar.setAttribute("aria-label", "Deck navigation");
     bar.innerHTML =
       '<a href="' + library + '">&larr; ' + libraryLabel + '</a>' +
-      '<span class="site-back-crumb">IB Science Learning Hub</span>' +
+      '<span class="site-topic" aria-label="Topic navigation"></span>' +
       '<a href="/">Hub home</a>';
     document.body.insertBefore(bar, document.body.firstChild);
+    try { addTopicLinks(bar.querySelector(".site-topic")); } catch (err) { /* optional enhancement */ }
+  }
+
+  // Previous / next topic in the same course, using the generated deck order.
+  function addTopicLinks(holder) {
+    if (!holder || typeof fetch !== "function" || typeof DOMParser !== "function") return;
+    var courseKey = isBio ? "biology" : isEss ? "ess" : null;
+    var current = "/slides/" + window.location.pathname.split("/").pop();
+    fetch("/slides/deck-order.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (order) {
+      if (!order || !courseKey || !order[courseKey]) return;
+      var list = order[courseKey];
+      var i = list.indexOf(current);
+      if (i < 0) return;
+      var parser = new DOMParser();
+      function titleOf(href, fallback) {
+        return fetch(href).then(function (r) { return r.text(); }).then(function (html) {
+          var doc = parser.parseFromString(html, "text/html");
+          var t = (doc.querySelector("title") || {}).textContent || fallback;
+          // Strip the course prefix ("IB DP Biology", "IB Biology", "IB ESS", "ESS Topic")
+          // so the link shows the topic code and name, e.g. "A1.2 — Nucleic Acids".
+          return t
+            .replace(/^\s*IB\s+(DP\s+)?(Biology|ESS)\s*/i, "")
+            .replace(/^\s*(ESS\s+)?Topic\s+/i, "")
+            .trim();
+        }).catch(function () { return fallback; });
+      }
+      var parts = [];
+      var linkFor = function (href, label, arrow) {
+        var a = document.createElement("a");
+        a.href = href;
+        a.textContent = arrow === "prev" ? "\u2039 " + label : label + " \u203A";
+        a.title = arrow === "prev" ? "Previous topic: " + label : "Next topic: " + label;
+        return a;
+      };
+      var jobs = [];
+      if (i > 0) jobs.push(titleOf(list[i - 1], "Previous topic").then(function (t) { return linkFor(list[i - 1], t, "prev"); }));
+      if (i < list.length - 1) jobs.push(titleOf(list[i + 1], "Next topic").then(function (t) { return linkFor(list[i + 1], t, "next"); }));
+      Promise.all(jobs).then(function (links) {
+        links.forEach(function (a) { holder.appendChild(a); });
+        // Show the count so students know where they are in the course.
+        var pos = document.createElement("span");
+        pos.className = "site-topic-pos";
+        pos.textContent = (i + 1) + " of " + list.length;
+        holder.insertBefore(pos, holder.firstChild);
+      });
+    });
   }
 
   // Bio decks use btnPrev/btnNext + slideCounter; ESS decks use prevBtn/nextBtn.

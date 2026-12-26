@@ -6,9 +6,9 @@ import Footer from "@/components/Footer";
 import { MailtoButton } from "@/components/MailtoSubscribe";
 
 export const metadata: Metadata = {
-  title: "Premium (Planned) | Monika Mehta — IB Science Learning Hub",
+  title: "Premium | Monika Mehta — IB Science Learning Hub",
   description:
-    "Our open-access commitment: core IBDP Biology and ESS resources remain free, with optional premium workbooks and bundles planned for the future.",
+    "Our open-access commitment: core IBDP Biology and ESS resources remain free, with optional premium workbooks and bundles in development for the future.",
 };
 
 const FREE_ITEMS = [
@@ -53,7 +53,7 @@ export default function PremiumPage() {
               Free first. Optional depth when you need it.
             </h1>
             <p className="mt-4 text-base sm:text-lg max-w-2xl leading-relaxed" style={{ color: "#7A5C52" }}>
-              Essential Biology, ESS, and scientific research learning materials will remain freely accessible. Optional premium resources are planned as a future convenience layer — nothing is for sale yet.
+              Essential Biology, ESS, and scientific research learning materials will remain freely accessible. Optional premium resources are in development as a future convenience layer — nothing is for sale yet.
             </p>
           </div>
         </section>
@@ -108,13 +108,13 @@ export default function PremiumPage() {
                     className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full mb-4"
                     style={{ background: "#F5EDE3", color: "#7A5C52" }}
                   >
-                    <Clock className="w-3.5 h-3.5" /> Optional · Coming Soon
+                    <Clock className="w-3.5 h-3.5" /> Optional · In development
                   </span>
                   <h2 className="text-2xl font-bold" style={{ color: "#2C1810" }}>
                     Premium Resource Library
                   </h2>
                   <p className="text-sm mt-2" style={{ color: "#7A5C52" }}>
-                    Planned paid extensions for structured depth and time-saving packaging.
+                    Paid extensions in development for structured depth and time-saving packaging.
                   </p>
                   <ul className="mt-6 space-y-3 text-sm" style={{ color: "#7A5C52" }}>
                     {PREMIUM_PLANNED.map((item) => (
